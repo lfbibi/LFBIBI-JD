@@ -10,7 +10,7 @@
    返回的 colo 读出实际落到的 Cloudflare 机房国家/城市（优选是
    anycast，查 IP 归属地全是美国没意义，colo 才是真落地）。
    探针免费额度 250 tests/小时，一轮测 110 条（220 tests），
-   结果存进 status.json 滚动积累，全部轮一遍约 8 小时。
+   结果存进 status.json 滚动积累，全部轮一遍约 17 小时。
    排序看移动、电信两探针里慢的那个，两家都快才靠前。
 4. 探针延迟 500ms 以下入围，发布最快 100 条到 nodes.txt，
    第 101~200 名发布到 nodes-backup.txt 作备用清单，
@@ -40,6 +40,19 @@ SOURCES = [
     ("joname1", "https://raw.githubusercontent.com/joname1/BestCFip/refs/heads/main/ipv4.txt"),
     ("wetest", "https://bestcf.tools12345.com/wetest/ipv4.txt"),
     ("ymyuuu", "https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv4.txt"),
+    ("lancelot", "https://raw.githubusercontent.com/LancelotRar/best-cf-ips/main/best-cf-ip-scanned-top400.txt"),
+    ("bestcf-domain-top", "https://bestcf.tools12345.com/domain/Domain-TOP.txt"),
+    ("bestcf-domain-asia", "https://bestcf.tools12345.com/domain/Domain-Asia.txt"),
+    ("bestcf-tiancheng", "https://bestcf.tools12345.com/tiancheng/all.txt"),
+    ("bestcf-wuya", "https://bestcf.tools12345.com/domain/wuya/all.txt"),
+    ("bestcf-uouin", "https://bestcf.tools12345.com/uouin/all.txt"),
+    ("bestcf-luoli", "https://bestcf.tools12345.com/luoli/all.txt"),
+    ("bestcf-ircf", "https://bestcf.tools12345.com/domain/ircf/all.txt"),
+    ("junzhen-telecom", "https://cf.junzhen.qzz.io/best_ips_bj.txt"),
+    ("junzhen-unicom", "https://cf.junzhen.qzz.io/best_ips.txt"),
+    ("svip-s", "https://raw.githubusercontent.com/svip-s/cloudflare_ip/refs/heads/main/best_ips.txt"),
+    ("bestcf-mia", "https://bestcf.tools12345.com/xinyitang3/ipv4.txt"),
+    ("love-ztm", "https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/ubest_ips.txt"),
 ]
 PUBLISH_N = 100      # 发布最快 100 条
 PROBE_MAX_MS = 500      # 探针延迟 500ms 以下才入围发布

@@ -6,9 +6,10 @@
 ## 源
 
 - cf-linglu 三份：`qilin_ip.txt` / `linglu-03.txt` 优选 IP、`vps789.txt` 优选域名
-- bestcf 优选域名全量、joname1 / wetest / ymyuuu 优选 IP
+- bestcf 聚合多源（域名全量/亚洲/高访问量、天诚、WuYa、UOUIN、LuoLi、IRCF、Mia）
+- joname1 / wetest / ymyuuu / LancelotRar / MJZ / SS / LZ 优选 IP
 
-合计 900 多条、重名重复、死活未验，不能直接塞订阅。
+合计 1800 多条、重名重复、死活未验，不能直接塞订阅。
 `deny.txt` 是拉黑名单：实测不通的地址写进去，永久剔除、自动补位。
 
 ## 转换与排查（每小时自动跑）
@@ -24,7 +25,7 @@
    延迟以探针实测为准，不拿 GitHub 机器（美国）的数字冒充。
    探针免费额度 250 tests/小时，每轮测最久没测的 110 条（220 tests），
    结果存 `status.json` 的 `probe_state` 滚动积累（36 小时有效），
-   全部轮一遍约 8 小时，名单随积累越来越准。
+   全部轮一遍约 17 小时，名单随积累越来越准。
    排序看移动、电信两探针里慢的那个，两家都快才靠前。
 4. 探针延迟 500ms 以下入围，发布最快 100 条到 `nodes.txt`，节点名 `TG灵风-优选NN·国家`；第 101~200 名发布到 `nodes-backup.txt` 作备用，节点名 `TG灵风-备用NN·国家`。
 
