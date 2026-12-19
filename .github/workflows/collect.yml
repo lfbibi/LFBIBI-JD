@@ -1,7 +1,7 @@
 name: collect
 on:
   schedule:
-    - cron: "23 */3 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,6 +22,6 @@ jobs:
         run: |
           git config user.name "lfbibi-jd-bot"
           git config user.email "actions@github.com"
-          git add nodes.txt status.json
+          git add nodes.txt nodes-backup.txt status.json
           git diff --cached --quiet || git commit -m "update nodes $(date -u +%FT%TZ)"
           git push
