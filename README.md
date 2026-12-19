@@ -1,6 +1,6 @@
 # LFBIBI-JD
 
-把 cf-linglu 的三份优选源转换成 edgetunnel 节点后台（10000.lfbibibi.cv）
+ 优选源转换成 edgetunnel 节点
 「自定义优选」能直接用的清单。
 
 ## 源
