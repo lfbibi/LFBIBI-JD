@@ -1,0 +1,27 @@
+name: collect
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 collect.py
+      - name: commit results
+        run: |
+          git config user.name "lfbibi-jd-bot"
+          git config user.email "actions@github.com"
+          git add nodes.txt status.json
+          git diff --cached --quiet || git commit -m "update nodes $(date -u +%FT%TZ)"
+          git push
