@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "23 * * * *"
   workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "send TG test alert"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -21,6 +26,7 @@ jobs:
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          TG_TEST: ${{ inputs.test_alert }}
       - name: commit results
         run: |
           git config user.name "lfbibi-jd-bot"
