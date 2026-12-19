@@ -1,19 +1,19 @@
 # LFBIBI-JD
 
- 优选源转换成 edgetunnel 节点
+把多份公开优选源转换成 edgetunnel 节点后台（10000.lfbibibi.cv）
 「自定义优选」能直接用的清单。
 
 ## 源
 
-- `qilin_ip.txt` — 优选 IP
-- `linglu-03.txt` — 优选 IP（带延迟标注）
-- `vps789.txt` — 优选域名
+- cf-linglu 三份：`qilin_ip.txt` / `linglu-03.txt` 优选 IP、`vps789.txt` 优选域名
+- bestcf 优选域名全量、joname1 / wetest / ymyuuu 优选 IP
 
-三份共 800 多条、重名重复、死活未验，不能直接塞订阅。
+合计 900 多条、重名重复、死活未验，不能直接塞订阅。
+`deny.txt` 是拉黑名单：实测不通的地址写进去，永久剔除、自动补位。
 
-## 转换与排查（每 3 小时自动跑）
+## 转换与排查（每小时自动跑）
 
-1. 抓三份源，解析 `地址:443#名字`，按地址去重。
+1. 抓各份源，解析地址，按地址去重，拉黑名单直接剔除。
 2. 第一层验证：逐个 TCP+TLS 握手，SNI 用订阅域名 `10000.lfbibibi.cv`
    并校验证书——只有真能接这个节点后台的 Cloudflare 边缘才通过，
    死的、非 CF 的刷掉。
@@ -24,23 +24,27 @@
    延迟以探针实测为准，不拿 GitHub 机器（美国）的数字冒充。
    探针免费额度 250 tests/小时，每轮测最久没测的 110 条（220 tests），
    结果存 `status.json` 的 `probe_state` 滚动积累（36 小时有效），
-   全部轮一遍约一天，名单随积累越来越准。
-4. 探针延迟 500ms 以下入围，发布最快 100 条到 `nodes.txt`，节点名 `TG灵风-优选NN·国家`。
+   全部轮一遍约 8 小时，名单随积累越来越准。
+   排序看移动、电信两探针里慢的那个，两家都快才靠前。
+4. 探针延迟 500ms 以下入围，发布最快 100 条到 `nodes.txt`，节点名 `TG灵风-优选NN·国家`；第 101~200 名发布到 `nodes-backup.txt` 作备用，节点名 `TG灵风-备用NN·国家`。
 
 兜底：探针整层失败时按第一层延迟发布并在 `status.json` 标注
 `mode: tls-fallback`；通过数太少时保留旧清单不覆盖。
 
 ## 使用
 
-把下面这行填进 edgetunnel 后台「优选订阅生成 → 自定义优选」，
-保存后刷新订阅即可多出 100 个优选节点：
+把下面两行填进 edgetunnel 后台「优选订阅生成 → 自定义优选」，
+保存后刷新订阅即可多出 100 个优选节点 + 100 个备用节点：
 
 ```
 https://raw.githubusercontent.com/lfbibi/LFBIBI-JD/main/nodes.txt
+https://raw.githubusercontent.com/lfbibi/LFBIBI-JD/main/nodes-backup.txt
 ```
 
 ## 产物
 
-- `nodes.txt` — 发布清单（自定义优选格式）
+- `nodes.txt` — 发布清单（最快 100 条）
+- `nodes-backup.txt` — 备用清单（第 101~200 名）
+- `deny.txt` — 拉黑名单
 - `status.json` — 每轮统计：各源条数、去重数、TLS 通过数、
   探针通过数、发布数、更新时间

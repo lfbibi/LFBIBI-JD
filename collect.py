@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """LFBIBI-JD: 把 cf-linglu 三份优选源转换成 edgetunnel 自定义优选可用的清单。
 
-流程（每 3 小时由 GitHub Actions 运行）：
-1. 抓三份源（qilin_ip / linglu-03 的 IP、vps789 的域名），解析去重。
+流程（每小时由 GitHub Actions 运行）：
+1. 抓多份公开优选源，解析去重，deny.txt 里的拉黑地址直接剔除。
 2. 第一层验证：逐个 TCP+TLS 握手，SNI 用订阅域名 10000.lfbibibi.cv，
    证书校验通过才算「真能接这个节点后台的 CF 边缘」，死的/非 CF 的刷掉。
 3. 第二层测速：TLS 通过者不限数量，全部轮换用 Globalping 探针
@@ -10,11 +10,12 @@
    返回的 colo 读出实际落到的 Cloudflare 机房国家/城市（优选是
    anycast，查 IP 归属地全是美国没意义，colo 才是真落地）。
    探针免费额度 250 tests/小时，一轮测 110 条（220 tests），
-   结果存进 status.json 滚动积累，全部轮一遍约一天。
+   结果存进 status.json 滚动积累，全部轮一遍约 8 小时。
+   排序看移动、电信两探针里慢的那个，两家都快才靠前。
 4. 探针延迟 500ms 以下入围，发布最快 100 条到 nodes.txt，
+   第 101~200 名发布到 nodes-backup.txt 作备用清单，
    格式 地址:443#TG灵风-优选NN·国家，
-   把 nodes.txt 的 raw 地址填进 edgetunnel 后台「自定义优选」一行即可，
-   订阅里自动多出这 30 个节点。
+   把两份清单的 raw 地址填进 edgetunnel 后台「自定义优选」即可。
 
 兜底：探针整层失败（限流等）时按第一层延迟发布并在 status.json 标注；
 第一层通过数太少时保留旧清单不覆盖。
@@ -35,13 +36,17 @@ SOURCES = [
     ("qilin_ip", "https://raw.githubusercontent.com/yanghanhanyingshi/cf-linglu/refs/heads/main/qilin_ip.txt"),
     ("linglu-03", "https://raw.githubusercontent.com/yanghanhanyingshi/cf-linglu/refs/heads/main/linglu-03.txt"),
     ("vps789", "https://raw.githubusercontent.com/yanghanhanyingshi/cf-linglu/refs/heads/main/vps789.txt"),
+    ("bestcf-domain", "https://bestcf.tools12345.com/domain/all.txt"),
+    ("joname1", "https://raw.githubusercontent.com/joname1/BestCFip/refs/heads/main/ipv4.txt"),
+    ("wetest", "https://bestcf.tools12345.com/wetest/ipv4.txt"),
+    ("ymyuuu", "https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv4.txt"),
 ]
 PUBLISH_N = 100      # 发布最快 100 条
 PROBE_MAX_MS = 500      # 探针延迟 500ms 以下才入围发布
 PROBE_BATCH = 110       # 每轮探针测速条数（110*2 探针=220 tests，额度 250/小时内；
                      # 全部 TLS 通过者不限数量轮换测，结果存 status.json 滚动积累）
 PROBE_STATE_TTL = 36 * 3600  # 探针测速结果有效期（秒），过期不参与发布
-PROBE_LOCATIONS = [{"city": "Guangzhou", "asn": 56040}, {"city": "Dongguan"}]
+PROBE_LOCATIONS = [{"country": "CN", "asn": 56040}, {"country": "CN", "asn": 4134}]  # 移动 + 电信
 # Cloudflare colo 代码 -> 国家/城市（只列常见，查不到就原样显示代码）
 COLO_NAME = {
     "HKG": "香港", "SIN": "新加坡", "NRT": "日本东京", "KIX": "日本大阪",
@@ -90,9 +95,11 @@ def parse_sources():
             line = line.strip()
             if not line:
                 continue
-            addr = line.split("#")[0].strip()
+            addr = line.split("#")[0].strip().split()[0] if line.split("#")[0].strip() else ""
             host, _, port = addr.rpartition(":")
-            if not host or port != "443":
+            if not host:  # 裸地址无端口，按 443 处理
+                host = addr
+            if "." not in host:
                 continue
             host = host.lower()
             n += 1
@@ -171,8 +178,26 @@ def globalping_probe(host):
         return None
 
 
+def load_deny():
+    f = ROOT / "deny.txt"
+    if not f.exists():
+        return set()
+    out = set()
+    for line in f.read_text().splitlines():
+        line = line.strip().split("#")[0].strip().lower()
+        if line:
+            out.add(line.rpartition(":")[0] if ":" in line else line)
+    return out
+
+
 def main():
     cands, counts = parse_sources()
+    deny = load_deny()
+    denied = [h for h in cands if h in deny]
+    for h in denied:
+        del cands[h]
+    if denied:
+        print(f"denied removed: {denied}")
     print(f"unique candidates: {len(cands)}")
 
     # 第一层：TLS 握手验证
@@ -186,6 +211,7 @@ def main():
         "sources": counts,
         "unique": len(cands),
         "tls_passed": len(passed),
+        "denied": len(denied),
     }
     old = ROOT / "nodes.txt"
     old_n = len([l for l in old.read_text().splitlines() if l.strip()]) if old.exists() else 0
@@ -224,7 +250,7 @@ def main():
     for h, res in probe.items():
         if res:
             probe_ok += 1
-            state[h] = {"ms": round(sum(t for t, _ in res) / len(res)),
+            state[h] = {"ms": round(max(t for t, _ in res)),  # 看慢的那家
                         "colo": min(res)[1], "probes": len(res), "ts": now}
         elif res is not None:
             state.pop(h, None)  # 探针明确测不通，旧结果作废
@@ -251,6 +277,15 @@ def main():
             lines.append(f"{h}:443#{name}")
         status["mode"] = "probe"
         status["colo"] = colo_dist
+        backup = qualified[PUBLISH_N:PUBLISH_N * 2]
+        blines = []
+        for i, h in enumerate(backup):
+            colo = state[h].get("colo")
+            place = COLO_NAME.get(colo, colo) if colo else None
+            name = f"TG灵风-备用{i+1:02d}" + (f"·{place}" if place else "")
+            blines.append(f"{h}:443#{name}")
+        (ROOT / "nodes-backup.txt").write_text("\n".join(blines) + ("\n" if blines else ""))
+        status["backup_published"] = len(blines)
     else:
         chosen = sorted(passed, key=lambda h: passed[h])[:PUBLISH_N]
         lines = [f"{h}:443#TG灵风-优选{i+1:02d}" for i, h in enumerate(chosen)]
