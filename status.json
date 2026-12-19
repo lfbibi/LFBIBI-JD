@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:24:14Z",
+  "updated_at": "2026-12-19T05:28:44Z",
   "sources": {
     "qilin_ip": 40,
     "linglu-03": 121,
@@ -23,11 +23,97 @@
     "love-ztm": 10
   },
   "unique": 1979,
-  "tls_passed": 1817,
+  "tls_passed": 1818,
   "denied": 3,
+  "sources_state": {
+    "qilin_ip": {
+      "hash": "756a405177f8d31c594a98960ca87203",
+      "last_changed": 1797658107
+    },
+    "linglu-03": {
+      "hash": "bbe14f01cca456ad068f5078d9e2079e",
+      "last_changed": 1797658107
+    },
+    "vps789": {
+      "hash": "22a08b449bf94eede0dbfe04cfabdb08",
+      "last_changed": 1797658107
+    },
+    "bestcf-domain": {
+      "hash": "ba79648a8ee7b52449d7cb3662a35a39",
+      "last_changed": 1797658107
+    },
+    "joname1": {
+      "hash": "c7f047692676538cf36132a46f0f2556",
+      "last_changed": 1797658107
+    },
+    "wetest": {
+      "hash": "cd501d667cda7b344fb5f616d1e43261",
+      "last_changed": 1797658107
+    },
+    "ymyuuu": {
+      "hash": "a23a9371f369bfafb21fddc51c90c0e5",
+      "last_changed": 1797658107
+    },
+    "lancelot": {
+      "hash": "9c1588e694d0c3d6682e0ed918ad5b5d",
+      "last_changed": 1797658107
+    },
+    "bestcf-domain-top": {
+      "hash": "dc7fed7328b70d71e152122ddaf56413",
+      "last_changed": 1797658107
+    },
+    "bestcf-domain-asia": {
+      "hash": "137f916264becc9302ded1814b278390",
+      "last_changed": 1797658107
+    },
+    "bestcf-tiancheng": {
+      "hash": "667f547c964b5d09fed8c7eb4a3da9dc",
+      "last_changed": 1797658107
+    },
+    "bestcf-wuya": {
+      "hash": "cb55f15a572f6ccfc5a9b2fda96810e0",
+      "last_changed": 1797658107
+    },
+    "bestcf-uouin": {
+      "hash": "d52df16e3b2b6403b8a765829080e70c",
+      "last_changed": 1797658107
+    },
+    "bestcf-luoli": {
+      "hash": "1e2bb8e09c10738203b63215936a3ac8",
+      "last_changed": 1797658107
+    },
+    "bestcf-ircf": {
+      "hash": "ce47b8e7bac51af24db8e6af2aeeeced",
+      "last_changed": 1797658107
+    },
+    "junzhen-telecom": {
+      "hash": "d0428ed22a0565e0e8252dce7d7a111d",
+      "last_changed": 1797658107
+    },
+    "junzhen-unicom": {
+      "hash": "369d01c77b866aadf7cbe786b7e002e0",
+      "last_changed": 1797658107
+    },
+    "svip-s": {
+      "hash": "9c209f2c23b6bd44faa1db294558cc2e",
+      "last_changed": 1797658107
+    },
+    "bestcf-mia": {
+      "hash": "56fa39d58d79bf6d061d1748f547240b",
+      "last_changed": 1797658107
+    },
+    "love-ztm": {
+      "hash": "73b16bdaa1f88326b906831cccd5552e",
+      "last_changed": 1797658107
+    }
+  },
+  "active_spares": [],
+  "stale_sources": [],
+  "replaced_sources": [],
+  "spare_pool_left": 8,
   "probe_tested": 110,
-  "probe_passed": 110,
-  "probe_state_size": 683,
+  "probe_passed": 108,
+  "probe_state_size": 790,
   "probe_state": {
     "v.recipes": {
       "ms": 184,
@@ -2633,12 +2719,6 @@
       "probes": 2,
       "ts": 1797652934
     },
-    "cdn.jsdelivr.net": {
-      "ms": 80,
-      "colo": null,
-      "probes": 2,
-      "ts": 1797652934
-    },
     "informahealthcare.com": {
       "ms": 260,
       "colo": "AMS",
@@ -4126,9 +4206,657 @@
       "colo": "SJC",
       "probes": 2,
       "ts": 1797657854
+    },
+    "140.245.65.122": {
+      "ms": 70,
+      "colo": "ICN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "getepic.com": {
+      "ms": 194,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "adbro.me": {
+      "ms": 201,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.18.42.104": {
+      "ms": 67,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "elfsight.com": {
+      "ms": 165,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "172.64.145.217": {
+      "ms": 77,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.18.243.164": {
+      "ms": 1176,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.16.222.85": {
+      "ms": 193,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.18.214.154": {
+      "ms": 212,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.224.133.136": {
+      "ms": 155,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "diesel.co.jp": {
+      "ms": 211,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "43.161.253.90": {
+      "ms": 65,
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "140.245.70.145": {
+      "ms": 3181,
+      "colo": "ICN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.17.210.160": {
+      "ms": 172,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "103.49.60.202": {
+      "ms": 183,
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.17.160.112": {
+      "ms": 185,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "openai.1.hhhhh.eu.org": {
+      "ms": 82,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "173.245.49.157": {
+      "ms": 167,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.19.152.147": {
+      "ms": 169,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "trustvox.com.br": {
+      "ms": 66,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.19.134.49": {
+      "ms": 183,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "wto.hhhhh.eu.org": {
+      "ms": 77,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.17.6.63": {
+      "ms": 168,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.16.193.210": {
+      "ms": 193,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "anydesk.com": {
+      "ms": 1195,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "162.159.250.198": {
+      "ms": 169,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "crunchyroll.com": {
+      "ms": 79,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "www.airpremia.com": {
+      "ms": 1149,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "sy.hhhhh.eu.org": {
+      "ms": 76,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "162.159.193.247": {
+      "ms": 209,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "deliveryhero.net": {
+      "ms": 87,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "jivetel.net": {
+      "ms": 202,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "basescan.org": {
+      "ms": 1212,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.16.247.105": {
+      "ms": 211,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.16.81.119": {
+      "ms": 213,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.16.125.54": {
+      "ms": 208,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "acsbapp.com": {
+      "ms": 220,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "162.159.248.135": {
+      "ms": 1173,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "foodpanda.hk": {
+      "ms": 65,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "162.159.207.243": {
+      "ms": 170,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.234.174.177": {
+      "ms": 138,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "zabbix.com": {
+      "ms": 204,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "the-ozone-project.com": {
+      "ms": 81,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "adster.tech": {
+      "ms": 257,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "172.66.44.75": {
+      "ms": 179,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.19.9.41": {
+      "ms": 1170,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "mona.co": {
+      "ms": 170,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "www.kia.com": {
+      "ms": 181,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.18.38.105": {
+      "ms": 87,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "54.116.249.102": {
+      "ms": 199,
+      "colo": "ICN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "wiki.gg": {
+      "ms": 1236,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "sift.com": {
+      "ms": 168,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.16.231.33": {
+      "ms": 165,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "ten.com": {
+      "ms": 171,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "162.159.246.68": {
+      "ms": 215,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "ay.delivery": {
+      "ms": 1165,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "blinkit.com": {
+      "ms": 86,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "ryn.ircf.space": {
+      "ms": 232,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.17.65.246": {
+      "ms": 197,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "57.131.149.183": {
+      "ms": 173,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "playsimple.co": {
+      "ms": 196,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "4dsply.com": {
+      "ms": 261,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "deliveroo.com": {
+      "ms": 169,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.16.205.4": {
+      "ms": 178,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "103.141.183.85": {
+      "ms": 1091,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "172.66.217.241": {
+      "ms": 202,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.17.79.158": {
+      "ms": 1171,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.19.231.200": {
+      "ms": 196,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "freeipapi.com": {
+      "ms": 225,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "163.128.99.8": {
+      "ms": 1273,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "dx.4.hhhhh.eu.org": {
+      "ms": 173,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "156.245.236.112": {
+      "ms": 66,
+      "colo": "TPE",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "adskeeper.com": {
+      "ms": 78,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "loox.io": {
+      "ms": 219,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "libsyn.com": {
+      "ms": 170,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "150.241.116.199": {
+      "ms": 225,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.16.237.56": {
+      "ms": 192,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "172.65.226.81": {
+      "ms": 175,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "www.nike.qa": {
+      "ms": 80,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.16.214.112": {
+      "ms": 199,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "nordpass.com": {
+      "ms": 175,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "ubuntu.com.cn": {
+      "ms": 267,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.19.84.99": {
+      "ms": 174,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "adikteev.com": {
+      "ms": 181,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "geode-sdk.org": {
+      "ms": 273,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.17.95.220": {
+      "ms": 176,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "adtidy.org": {
+      "ms": 167,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "www.airasia.com": {
+      "ms": 84,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "uplus.co.kr": {
+      "ms": 174,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "postman.com": {
+      "ms": 235,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.17.136.42": {
+      "ms": 165,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "45.62.126.93": {
+      "ms": 167,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "80.251.216.188": {
+      "ms": 177,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.17.155.15": {
+      "ms": 183,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "1111111.hhhhh.eu.org": {
+      "ms": 1184,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "lt.1.hhhhh.eu.org": {
+      "ms": 239,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.18.208.202": {
+      "ms": 211,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.18.35.118": {
+      "ms": 81,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "footystats.org": {
+      "ms": 210,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.18.33.227": {
+      "ms": 82,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "adtarget.biz": {
+      "ms": 227,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "172.64.79.132": {
+      "ms": 190,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "185.238.248.159": {
+      "ms": 170,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.18.151.95": {
+      "ms": 192,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.17.201.46": {
+      "ms": 195,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "104.19.148.197": {
+      "ms": 210,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "smt.ircf.space": {
+      "ms": 175,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797658124
+    },
+    "163.61.44.174": {
+      "ms": 282,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797658124
     }
   },
-  "probe_qualified": 622,
+  "probe_qualified": 716,
   "mode": "probe",
   "colo": {
     "新加坡": 71,
