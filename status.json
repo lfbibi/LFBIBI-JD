@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:59:33Z",
+  "updated_at": "2026-12-19T05:24:14Z",
   "sources": {
     "qilin_ip": 40,
     "linglu-03": 121,
@@ -7,14 +7,27 @@
     "bestcf-domain": 84,
     "joname1": 99,
     "wetest": 17,
-    "ymyuuu": 10
+    "ymyuuu": 10,
+    "lancelot": 400,
+    "bestcf-domain-top": 305,
+    "bestcf-domain-asia": 85,
+    "bestcf-tiancheng": 76,
+    "bestcf-wuya": 45,
+    "bestcf-uouin": 42,
+    "bestcf-luoli": 33,
+    "bestcf-ircf": 32,
+    "junzhen-telecom": 27,
+    "junzhen-unicom": 12,
+    "svip-s": 14,
+    "bestcf-mia": 16,
+    "love-ztm": 10
   },
-  "unique": 921,
-  "tls_passed": 884,
+  "unique": 1979,
+  "tls_passed": 1817,
   "denied": 3,
   "probe_tested": 110,
-  "probe_passed": 106,
-  "probe_state_size": 573,
+  "probe_passed": 110,
+  "probe_state_size": 683,
   "probe_state": {
     "v.recipes": {
       "ms": 184,
@@ -3453,9 +3466,669 @@
       "colo": "NRT",
       "probes": 2,
       "ts": 1797656373
+    },
+    "maptiler.com": {
+      "ms": 184,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "54.180.151.15": {
+      "ms": 1197,
+      "colo": "ICN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.16.199.46": {
+      "ms": 194,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "ask.ircf.space": {
+      "ms": 225,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "hpyrdr.com": {
+      "ms": 201,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.83.189": {
+      "ms": 175,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.255.75": {
+      "ms": 170,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.66.134.106": {
+      "ms": 225,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "affirm.com": {
+      "ms": 216,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.171.73": {
+      "ms": 194,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "cm.1.hhhhh.eu.org": {
+      "ms": 83,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "adnz.co": {
+      "ms": 224,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.64.190.52": {
+      "ms": 173,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.189.126": {
+      "ms": 167,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "ably.io": {
+      "ms": 1242,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.184.138": {
+      "ms": 175,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "162.159.249.144": {
+      "ms": 1203,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.16.246.141": {
+      "ms": 177,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "statsigcdn.com": {
+      "ms": 192,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "www.razer.com": {
+      "ms": 167,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.212.26": {
+      "ms": 170,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "162.159.84.18": {
+      "ms": 169,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.215.119": {
+      "ms": 175,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.21.224.64": {
+      "ms": 176,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.226.198": {
+      "ms": 1181,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.16.15.206": {
+      "ms": 185,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "34.81.235.161": {
+      "ms": 74,
+      "colo": "TPE",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.19.63.172": {
+      "ms": 175,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "qms.2.hhhhh.eu.org": {
+      "ms": 80,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.19.215.160": {
+      "ms": 185,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.64.83.237": {
+      "ms": 1207,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.136.53": {
+      "ms": 171,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "ssm.codes": {
+      "ms": 242,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.19.220.187": {
+      "ms": 210,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "betterstackdata.com": {
+      "ms": 241,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.38.165": {
+      "ms": 176,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "reclameaqui.com.br": {
+      "ms": 104,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.99.111": {
+      "ms": 238,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.25.204": {
+      "ms": 198,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "asu.edu": {
+      "ms": 211,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "ipwho.is": {
+      "ms": 211,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.16.192.117": {
+      "ms": 196,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.16.223.110": {
+      "ms": 1205,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "sportradar.com": {
+      "ms": 208,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.223.161": {
+      "ms": 165,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "rgstatic.net": {
+      "ms": 81,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "217.142.230.183": {
+      "ms": 252,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "bids.ws": {
+      "ms": 1281,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "43.161.253.137": {
+      "ms": 66,
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.16.218.74": {
+      "ms": 209,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.16.215.18": {
+      "ms": 210,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "vinted.fr": {
+      "ms": 1179,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "asurascans.com": {
+      "ms": 232,
+      "colo": "AMS",
+      "probes": 1,
+      "ts": 1797657854
+    },
+    "104.17.59.11": {
+      "ms": 184,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.84.105": {
+      "ms": 1230,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.19.245.103": {
+      "ms": 174,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "35.74.79.196": {
+      "ms": 174,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "141.101.120.73": {
+      "ms": 1242,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.66.136.200": {
+      "ms": 199,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.254.198": {
+      "ms": 193,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.66.213.108": {
+      "ms": 217,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.19.19.28": {
+      "ms": 1196,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "trafficstars.com": {
+      "ms": 1221,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.64.154.178": {
+      "ms": 64,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "2markers.com": {
+      "ms": 267,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.153.148": {
+      "ms": 1174,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.54.77": {
+      "ms": 170,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "www.aeon.info": {
+      "ms": 211,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "yd.5.hhhhh.eu.org": {
+      "ms": 185,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.21.236.13": {
+      "ms": 1197,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.19.226.172": {
+      "ms": 183,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.22.186": {
+      "ms": 210,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "myuplink.com": {
+      "ms": 79,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.com.tw": {
+      "ms": 1212,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.19.241.2": {
+      "ms": 178,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "167.104.102.154": {
+      "ms": 129,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.76.3": {
+      "ms": 175,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "baidu.co.cz": {
+      "ms": 1223,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.210.101": {
+      "ms": 173,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.19.82.13": {
+      "ms": 170,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "139.180.146.83": {
+      "ms": 379,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "qrscanner.live": {
+      "ms": 259,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.19.166.116": {
+      "ms": 193,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "bulbagarden.net": {
+      "ms": 205,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "158.51.109.92": {
+      "ms": 222,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.64.95.156": {
+      "ms": 184,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.64.235.157": {
+      "ms": 196,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.19.143.234": {
+      "ms": 207,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.78.43": {
+      "ms": 1206,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "dx.5.hhhhh.eu.org": {
+      "ms": 114,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "one2car.com": {
+      "ms": 1178,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "192.129.240.161": {
+      "ms": 185,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "piano.io": {
+      "ms": 175,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "termsfeed.com": {
+      "ms": 212,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.64.72.206": {
+      "ms": 176,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.65.238.68": {
+      "ms": 1224,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "mydramalist.com": {
+      "ms": 226,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "media6degrees.com": {
+      "ms": 181,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "news.cathaypacific.com": {
+      "ms": 2264,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "yd.4.hhhhh.eu.org": {
+      "ms": 211,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.18.133.49": {
+      "ms": 175,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "172.66.197.108": {
+      "ms": 226,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "fyndiq.se": {
+      "ms": 174,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "cm.hhhhh.eu.org": {
+      "ms": 68,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.22.49": {
+      "ms": 177,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.90.253": {
+      "ms": 177,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.17.177.84": {
+      "ms": 213,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "scheels.com": {
+      "ms": 66,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "name.com": {
+      "ms": 1203,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
+    },
+    "104.16.245.235": {
+      "ms": 166,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797657854
     }
   },
-  "probe_qualified": 533,
+  "probe_qualified": 622,
   "mode": "probe",
   "colo": {
     "新加坡": 71,
