@@ -23,6 +23,8 @@
 第一层通过数太少时保留旧清单不覆盖。
 """
 import concurrent.futures
+import os
+import statistics
 import hashlib
 import json
 import re
@@ -58,7 +60,11 @@ SOURCES = [
 ]
 PUBLISH_N = 100      # 发布最快 100 条
 PROBE_MAX_MS = 500      # 探针延迟 500ms 以下才入围发布
-PROBE_BATCH = 110       # 每轮探针测速条数（110*2 探针=220 tests，额度 250/小时内；
+PROBE_BATCH = 110
+FRESH_BATCH = 15     # 每轮抽测已发布节点保鲜（占 110 额度内的 15 条）
+COUNTRY_CAP = 60     # 主清单单国上限，防单机房抖动大面积受影响
+AUTO_DENY_FAILS = 3  # 探针连续测不通次数达到后自动拉黑
+AUTO_DENY_DAYS = 30  # 自动拉黑天数       # 每轮探针测速条数（110*2 探针=220 tests，额度 250/小时内；
                      # 全部 TLS 通过者不限数量轮换测，结果存 status.json 滚动积累）
 PROBE_STATE_TTL = 36 * 3600  # 探针测速结果有效期（秒），过期不参与发布
 PROBE_LOCATIONS = [{"country": "CN", "asn": 56040}, {"country": "CN", "asn": 4134}]  # 移动 + 电信
@@ -275,6 +281,39 @@ def load_deny():
     return out
 
 
+def tg_alert(status):
+    """异常事件发 TG 私聊（需仓库 Secrets 配 TG_BOT_TOKEN / TG_CHAT_ID，未配则跳过）。"""
+    token = os.environ.get("TG_BOT_TOKEN")
+    chat = os.environ.get("TG_CHAT_ID")
+    events = []
+    for r in status.get("replaced_sources") or []:
+        events.append(f"源停更已换：{r['dead']} → {r['spare']}")
+    if status.get("stale_sources") and not status.get("replaced_sources"):
+        events.append(f"源停更无备用顶上：{status['stale_sources']}")
+    if status.get("newly_auto_denied"):
+        events.append(f"自动拉黑 {len(status['newly_auto_denied'])} 个死地址")
+    if status.get("mode") == "tls-fallback":
+        events.append("探针层异常，本轮按 TLS 延迟兜底发布")
+    if status.get("published", 0) < PUBLISH_N:
+        events.append(f"发布条数不足：{status.get('published')}")
+    if not events:
+        return
+    print("alert events:", events)
+    if not token or not chat:
+        print("TG secrets not configured, alert skipped")
+        return
+    text = "优选清单 LFBIBI-JD 提醒\n" + "\n".join(events)
+    try:
+        req = urllib.request.Request(
+            f"https://api.telegram.org/bot{token}/sendMessage",
+            data=json.dumps({"chat_id": chat, "text": text}).encode(),
+            headers={"Content-Type": "application/json"})
+        urllib.request.urlopen(req, timeout=15)
+        print("TG alert sent")
+    except Exception as e:
+        print("TG alert failed:", e)
+
+
 def main():
     now0 = int(time.time())
     prev_status = {}
@@ -285,6 +324,9 @@ def main():
             prev_status = {}
     cands, counts, src_info = collect_sources(prev_status, now0)
     deny = load_deny()
+    auto_deny = {h: until for h, until in (prev_status.get("auto_deny") or {}).items()
+                 if until > now0}
+    deny |= set(auto_deny)
     denied = [h for h in cands if h in deny]
     for h in denied:
         del cands[h]
@@ -304,6 +346,7 @@ def main():
         "unique": len(cands),
         "tls_passed": len(passed),
         "denied": len(denied),
+        "auto_deny": auto_deny,
         **src_info,
     }
     old = ROOT / "nodes.txt"
@@ -332,33 +375,78 @@ def main():
     # 只保留仍在候选里且未过期的旧结果
     state = {h: v for h, v in state.items()
              if h in passed and now - v.get("ts", 0) < PROBE_STATE_TTL}
-    pool = sorted(passed,
-                  key=lambda h: (state.get(h, {}).get("ts", 0),
-                                 hashlib.md5(h.encode()).hexdigest()))[:PROBE_BATCH]
+    # 保鲜复测：已发布节点里最久没测的 FRESH_BATCH 条优先复测，掉队立刻换下
+    published_hosts = []
+    if old.exists():
+        for line in old.read_text().splitlines():
+            a = line.strip().split("#")[0]
+            if ":" in a:
+                published_hosts.append(a.rpartition(":")[0].lower())
+    fresh = sorted((h for h in published_hosts if h in passed),
+                   key=lambda h: state.get(h, {}).get("ts", 0))[:FRESH_BATCH]
+    rotation = sorted((h for h in passed if h not in fresh),
+                      key=lambda h: (state.get(h, {}).get("ts", 0),
+                                     hashlib.md5(h.encode()).hexdigest()))
+    pool = fresh + rotation[:PROBE_BATCH - len(fresh)]
+    status["fresh_retested"] = len(fresh)
     print(f"probe batch: {len(pool)} of {len(passed)} tls-passed, state {len(state)}")
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
         probe = dict(zip(pool, ex.map(globalping_probe, pool)))
     probe_ok = 0
+    fails = dict(prev_status.get("probe_fails") or {})
+    newly_auto_denied = []
     for h, res in probe.items():
         if res:
             probe_ok += 1
-            state[h] = {"ms": round(max(t for t, _ in res)),  # 看慢的那家
+            ms = round(max(t for t, _ in res))  # 看慢的那家
+            hist = ((state.get(h) or {}).get("hist") or [])[-4:] + [ms]
+            state[h] = {"ms": ms, "hist": hist,
                         "colo": min(res)[1], "probes": len(res), "ts": now}
+            fails.pop(h, None)
         elif res is not None:
             state.pop(h, None)  # 探针明确测不通，旧结果作废
+            fails[h] = fails.get(h, 0) + 1
+            if fails[h] >= AUTO_DENY_FAILS:
+                auto_deny[h] = now + AUTO_DENY_DAYS * 86400
+                newly_auto_denied.append(h)
+                fails.pop(h, None)
+    status["probe_fails"] = fails
+    status["auto_deny"] = auto_deny
+    status["newly_auto_denied"] = newly_auto_denied
+    if newly_auto_denied:
+        print(f"auto-denied after {AUTO_DENY_FAILS} fails: {newly_auto_denied}")
     status["probe_tested"] = len(pool)
     status["probe_passed"] = probe_ok
     status["probe_state_size"] = len(state)
     status["probe_state"] = state
     print(f"probe passed: {probe_ok}/{len(pool)}, state now {len(state)}")
 
-    # 发布：探针延迟 <500ms 入围，按延迟取最快 PUBLISH_N 条
-    qualified = sorted((h for h, v in state.items() if v["ms"] < PROBE_MAX_MS),
-                       key=lambda h: state[h]["ms"])
+    # 发布：稳定性评分 = 历史延迟中位数 + 抖动惩罚；香港落地加权优先。
+    # 评分 <500 入围，主清单单国最多 COUNTRY_CAP 条。
+    def score(h):
+        v = state[h]
+        hist = v.get("hist") or [v["ms"]]
+        jitter = statistics.pstdev(hist) if len(hist) > 1 else 0
+        sc = statistics.median(hist) + 0.5 * jitter
+        if v.get("colo") == "HKG":
+            sc *= 0.85
+        return sc
+    qualified = sorted((h for h in state if score(h) < PROBE_MAX_MS), key=score)
     status["probe_qualified"] = len(qualified)
     if len(qualified) >= 15:
-        chosen = qualified[:PUBLISH_N]
+        chosen, rest, per_country = [], [], {}
+        for h in qualified:
+            place = COLO_NAME.get(state[h].get("colo"), state[h].get("colo")) or "未知"
+            if len(chosen) < PUBLISH_N and per_country.get(place, 0) < COUNTRY_CAP:
+                chosen.append(h)
+                per_country[place] = per_country.get(place, 0) + 1
+            else:
+                rest.append(h)
+        if len(chosen) < PUBLISH_N:  # 国家太少凑不满时放宽上限补齐
+            fill = rest[:PUBLISH_N - len(chosen)]
+            chosen += fill
+            rest = [h for h in rest if h not in fill]
         lines = []
         colo_dist = {}
         for i, h in enumerate(chosen):
@@ -370,7 +458,7 @@ def main():
             lines.append(f"{h}:443#{name}")
         status["mode"] = "probe"
         status["colo"] = colo_dist
-        backup = qualified[PUBLISH_N:PUBLISH_N * 2]
+        backup = rest[:PUBLISH_N]
         blines = []
         for i, h in enumerate(backup):
             colo = state[h].get("colo")
@@ -395,6 +483,7 @@ def main():
     status.update(ok=True, published=len(lines),
                   top=[l.split("#")[1] + " " + l.split(":")[0] for l in lines[:5]])
     (ROOT / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=2))
+    tg_alert(status)
     print(f"published {len(lines)} nodes, mode={status['mode']}")
     for l in lines:
         print(" ", l)
