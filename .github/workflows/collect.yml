@@ -18,6 +18,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 collect.py
+        env:
+        TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+        TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
       - name: commit results
         run: |
           git config user.name "lfbibi-jd-bot"
