@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:46:51Z",
+  "updated_at": "2026-12-19T02:54:25Z",
   "sources": {
     "qilin_ip": 40,
     "linglu-03": 131,
@@ -9,12 +9,12 @@
     "wetest": 17,
     "ymyuuu": 10
   },
-  "unique": 941,
-  "tls_passed": 903,
-  "denied": 0,
+  "unique": 938,
+  "tls_passed": 901,
+  "denied": 3,
   "probe_tested": 110,
-  "probe_passed": 109,
-  "probe_state_size": 322,
+  "probe_passed": 108,
+  "probe_state_size": 427,
   "probe_state": {
     "v.recipes": {
       "ms": 184,
@@ -247,12 +247,6 @@
     "registry.npmjs.org": {
       "ms": 161,
       "colo": "LAX",
-      "probes": 1,
-      "ts": 1797646371
-    },
-    "cf.777791.xyz": {
-      "ms": 52,
-      "colo": "SIN",
       "probes": 1,
       "ts": 1797646371
     },
@@ -640,12 +634,6 @@
       "probes": 1,
       "ts": 1797646371
     },
-    "cfyx.hwc.qsesvick.top": {
-      "ms": 55,
-      "colo": "NRT",
-      "probes": 1,
-      "ts": 1797646371
-    },
     "cd.cloudflare.19931110.xyz": {
       "ms": 51,
       "colo": "SIN",
@@ -841,12 +829,6 @@
     "104.18.255.167": {
       "ms": 169,
       "colo": "LAX",
-      "probes": 1,
-      "ts": 1797647658
-    },
-    "ping.ctrl.li": {
-      "ms": 56,
-      "colo": "NRT",
       "probes": 1,
       "ts": 1797647658
     },
@@ -1947,9 +1929,657 @@
       "colo": "AMS",
       "probes": 2,
       "ts": 1797648411
+    },
+    "neko.cloudd.eu.org": {
+      "ms": 81,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.mc.js.cool": {
+      "ms": 68,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "cf1s.cf.3666888.xyz": {
+      "ms": 77,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "qoj.ac": {
+      "ms": 198,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "ncdc.gov.ng": {
+      "ms": 179,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "yong.880805.xyz": {
+      "ms": 262,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.jsdelivr.com": {
+      "ms": 251,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "login.rockwellautomation.com": {
+      "ms": 78,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.acces-maroc.ma": {
+      "ms": 1188,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.dentoncounty.gov": {
+      "ms": 52,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "172.64.144.37": {
+      "ms": 67,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "mfa.gov.ua": {
+      "ms": 65,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "yx.cf.090227.xyz": {
+      "ms": 75,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "bluehost.com": {
+      "ms": 75,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.hongkongairport.com": {
+      "ms": 175,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.17.52.205": {
+      "ms": 157,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "s.bookcdn.com": {
+      "ms": 1181,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "esm.run": {
+      "ms": 210,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.19.247.218": {
+      "ms": 165,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "icook.tw": {
+      "ms": 189,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "zabc.net": {
+      "ms": 208,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "dango.co": {
+      "ms": 188,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "172.64.156.99": {
+      "ms": 69,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "servo.org": {
+      "ms": 265,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "mvnrepository.com": {
+      "ms": 174,
+      "colo": "FRA",
+      "probes": 1,
+      "ts": 1797648865
+    },
+    "zj.7star.eu.cc": {
+      "ms": 107,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.18.47.99": {
+      "ms": 71,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "flightradar24.com": {
+      "ms": 194,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "172.64.149.31": {
+      "ms": 69,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "totoro.im": {
+      "ms": 222,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "komga.aqua-aria.company": {
+      "ms": 69,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "fw8je9.cf.3666888.xyz": {
+      "ms": 62,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "pages.dev": {
+      "ms": 171,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "dash.cloudflare.com": {
+      "ms": 1173,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "merlin.ns.cloudflare.com": {
+      "ms": 67,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.18.44.158": {
+      "ms": 71,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.19.154.200": {
+      "ms": 177,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "img.856518.xyz": {
+      "ms": 86,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.ntu.edu.com": {
+      "ms": 259,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "glitterx.cloud": {
+      "ms": 200,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "172.64.156.112": {
+      "ms": 88,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "academy.7shifts.com": {
+      "ms": 82,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "uptimerobot.com": {
+      "ms": 221,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "i.loli.net": {
+      "ms": 191,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "cdn.555586.xyz": {
+      "ms": 162,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "sanctuarywealth.com": {
+      "ms": 258,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "cdn.cf.3666888.xyz": {
+      "ms": 107,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.wto.org": {
+      "ms": 87,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.udacity.com": {
+      "ms": 72,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.vmware.com": {
+      "ms": 66,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "store.ubisoft.com": {
+      "ms": 154,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "6.cf.3666888.xyz": {
+      "ms": 106,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "cloudflare-ech.com": {
+      "ms": 164,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "gateway.ipfsscan.io": {
+      "ms": 256,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "2.cf.3666888.xyz": {
+      "ms": 109,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "js.org": {
+      "ms": 203,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "youxuan.cf.123456.xyz": {
+      "ms": 49,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "lightnovelpub.com": {
+      "ms": 230,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.18.38.108": {
+      "ms": 66,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.17.59.247": {
+      "ms": 166,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.people.inc": {
+      "ms": 166,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.17.142.212": {
+      "ms": 167,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "skk.moe": {
+      "ms": 265,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "stlouiscountymo.gov": {
+      "ms": 173,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.galgamex.net": {
+      "ms": 64,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "shields.io": {
+      "ms": 1194,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "nodejs.org": {
+      "ms": 193,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.18.35.22": {
+      "ms": 80,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "fn.130519.xyz": {
+      "ms": 109,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.dg22.top": {
+      "ms": 81,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "cookiebot.com": {
+      "ms": 163,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "yg11.ygkkk.dpdns.org": {
+      "ms": 70,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "i.pixiv.nl": {
+      "ms": 188,
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "aaa.cloudflare.182682.xyz": {
+      "ms": 55,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "thebeat.gehealthcare.com": {
+      "ms": 212,
+      "colo": "PHL",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "162.159.160.67": {
+      "ms": 1220,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.17.153.233": {
+      "ms": 170,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "pubs.acs.org": {
+      "ms": 155,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "comet57.cf.090227.xyz": {
+      "ms": 87,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.17.139.37": {
+      "ms": 162,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.postman.com": {
+      "ms": 225,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "172.64.147.67": {
+      "ms": 69,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "172.64.145.119": {
+      "ms": 88,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "bestcf.030101.xyz": {
+      "ms": 210,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "digitalocean.com": {
+      "ms": 1182,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "gamebanana.com": {
+      "ms": 206,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "cmcc.vvvv.ee": {
+      "ms": 82,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "trump.com": {
+      "ms": 159,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "kickstarter.com": {
+      "ms": 75,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.17.116.199": {
+      "ms": 192,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.18.46.234": {
+      "ms": 70,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "cloudflare.pay": {
+      "ms": 167,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "play.mc.js.cool": {
+      "ms": 54,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "www.jp.pima.gov": {
+      "ms": 66,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "wppaunz.com": {
+      "ms": 65,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "lt.1930812.xyz": {
+      "ms": 68,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.18.38.100": {
+      "ms": 84,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "172.64.156.133": {
+      "ms": 64,
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "bestcfv4.030101.xyz": {
+      "ms": 163,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.25.252.155": {
+      "ms": 207,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "kick.com": {
+      "ms": 158,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "virtualcommtraining.verizon.com": {
+      "ms": 208,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "104.16.241.126": {
+      "ms": 1189,
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "cfip.1323123.xyz": {
+      "ms": 1183,
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "sanwang.cf.3666888.xyz": {
+      "ms": 62,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "cfyx.aliyun.20237737.xyz": {
+      "ms": 107,
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "help.kolet.com": {
+      "ms": 178,
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797648865
+    },
+    "help.x.com": {
+      "ms": 160,
+      "colo": null,
+      "probes": 1,
+      "ts": 1797648865
     }
   },
-  "probe_qualified": 315,
+  "probe_qualified": 412,
   "mode": "probe",
   "colo": {
     "新加坡": 73,
