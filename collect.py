@@ -286,6 +286,8 @@ def tg_alert(status):
     token = os.environ.get("TG_BOT_TOKEN")
     chat = os.environ.get("TG_CHAT_ID")
     events = []
+    if os.environ.get("TG_TEST") == "true":
+        events.append("测试提醒：TG 通道已接通")
     for r in status.get("replaced_sources") or []:
         events.append(f"源停更已换：{r['dead']} → {r['spare']}")
     if status.get("stale_sources") and not status.get("replaced_sources"):
