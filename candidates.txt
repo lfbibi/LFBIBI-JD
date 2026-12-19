@@ -1,0 +1,10 @@
+# 备用源池：一行「名字 地址」。现役源 48 小时没更新被自动停用时，
+# 按顺序激活这里的源顶上。池子快空时由维护任务去 GitHub 抓新源补充。
+bestcf-vps789-top100 https://bestcf.tools12345.com/vps789/top100.txt
+bestcf-cfyes https://bestcf.tools12345.com/cfyes/ipv4.txt
+bestcf-domain-mini https://bestcf.tools12345.com/domain/mini.txt
+bestcf-ygkkk https://bestcf.tools12345.com/domain/ygkkk/all.txt
+bestcf-qms https://bestcf.tools12345.com/domain/qms/all.txt
+jiechao https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/refs/heads/main/data/ipapi.txt
+bestcf-senflare-domain https://bestcf.tools12345.com/domain/senflare/all.txt
+love-ztm-telecom https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/best_ips.txt

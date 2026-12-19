@@ -12,6 +12,11 @@
 合计 1800 多条、重名重复、死活未验，不能直接塞订阅。
 `deny.txt` 是拉黑名单：实测不通的地址写进去，永久剔除、自动补位。
 
+源排查：每轮记录每个源的内容指纹，**48 小时没更新的源自动停用**，
+并从 `candidates.txt` 备用源池按顺序激活新源顶上，停用与顶替记录在
+`status.json` 的 `stale_sources` / `replaced_sources`。备用池快空时
+由维护任务去 GitHub 抓取仍在更新的新源实测后补充。
+
 ## 转换与排查（每小时自动跑）
 
 1. 抓各份源，解析地址，按地址去重，拉黑名单直接剔除。
@@ -47,5 +52,6 @@ https://raw.githubusercontent.com/lfbibi/LFBIBI-JD/main/nodes-backup.txt
 - `nodes.txt` — 发布清单（最快 100 条）
 - `nodes-backup.txt` — 备用清单（第 101~200 名）
 - `deny.txt` — 拉黑名单
+- `candidates.txt` — 备用源池（源停更时自动顶上）
 - `status.json` — 每轮统计：各源条数、去重数、TLS 通过数、
   探针通过数、发布数、更新时间

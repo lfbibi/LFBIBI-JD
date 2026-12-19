@@ -3,6 +3,8 @@
 
 流程（每小时由 GitHub Actions 运行）：
 1. 抓多份公开优选源，解析去重，deny.txt 里的拉黑地址直接剔除。
+   源排查：每轮记每个源的内容指纹，48 小时没变化判定停更、自动停用，
+   并从 candidates.txt 备用源池激活新源顶上。
 2. 第一层验证：逐个 TCP+TLS 握手，SNI 用订阅域名 10000.lfbibibi.cv，
    证书校验通过才算「真能接这个节点后台的 CF 边缘」，死的/非 CF 的刷掉。
 3. 第二层测速：TLS 通过者不限数量，全部轮换用 Globalping 探针
@@ -92,35 +94,105 @@ def fetch(url):
         return r.read().decode("utf-8", "ignore")
 
 
-def parse_sources():
-    """返回 {host: {source, is_ip}}，按源优先级先到先得。"""
-    out = {}
+SOURCE_STALE_SEC = 48 * 3600  # 源内容 48 小时没变化判定停更，自动停用
+
+
+def parse_text(text):
+    hosts = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        addr = line.split("#")[0].strip().split()[0] if line.split("#")[0].strip() else ""
+        host, _, port = addr.rpartition(":")
+        if not host:  # 裸地址无端口，按 443 处理
+            host = addr
+        if "." not in host:
+            continue
+        hosts.append(host.lower())
+    return hosts
+
+
+def load_candidates():
+    """备用源池 candidates.txt：一行「名字 地址」，源停更时自动顶上。"""
+    f = ROOT / "candidates.txt"
+    out = []
+    if f.exists():
+        for line in f.read_text().splitlines():
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            parts = line.split()
+            if len(parts) == 2:
+                out.append((parts[0], parts[1]))
+    return out
+
+
+def collect_sources(prev_status, now):
+    """抓全部源并做停更排查。返回 (候选dict, 各源条数, 状态dict)。
+    每轮记每个源的内容指纹；48 小时没变化的源自动停用，
+    并从备用源池激活一个新源顶上（激活记录存 status.json）。"""
+    state = dict(prev_status.get("sources_state") or {})
+    active_spares = list(prev_status.get("active_spares") or [])
+    spares = load_candidates()
+    spare_map = dict(spares)
+    all_sources = SOURCES + [(n, spare_map[n]) for n in active_spares if n in spare_map]
+
+    per_source = {}
     counts = {}
-    for name, url in SOURCES:
+    for name, url in all_sources:
         try:
             text = fetch(url)
         except Exception as e:
             print(f"source {name} fetch failed: {e}")
             counts[name] = 0
+            per_source[name] = []
             continue
-        n = 0
-        for line in text.splitlines():
-            line = line.strip()
-            if not line:
-                continue
-            addr = line.split("#")[0].strip().split()[0] if line.split("#")[0].strip() else ""
-            host, _, port = addr.rpartition(":")
-            if not host:  # 裸地址无端口，按 443 处理
-                host = addr
-            if "." not in host:
-                continue
-            host = host.lower()
-            n += 1
+        hosts = parse_text(text)
+        per_source[name] = hosts
+        counts[name] = len(hosts)
+        fp = hashlib.md5(text.encode()).hexdigest()
+        old = state.get(name) or {}
+        if old.get("hash") != fp:
+            state[name] = {"hash": fp, "last_changed": now}
+        print(f"source {name}: {len(hosts)} lines")
+
+    stale = [n for n, _ in all_sources
+             if now - (state.get(n) or {}).get("last_changed", now) > SOURCE_STALE_SEC]
+    replaced = []
+    if stale:
+        print(f"stale sources (>48h unchanged): {stale}")
+        for dead in stale:
+            nxt = next((n for n, _ in spares
+                        if n not in active_spares and n not in stale), None)
+            if not nxt:
+                print("spare pool empty, no replacement")
+                break
+            active_spares.append(nxt)
+            replaced.append({"dead": dead, "spare": nxt})
+            try:
+                text = fetch(spare_map[nxt])
+                per_source[nxt] = parse_text(text)
+                counts[nxt] = len(per_source[nxt])
+                state[nxt] = {"hash": hashlib.md5(text.encode()).hexdigest(),
+                              "last_changed": now}
+                print(f"spare activated: {nxt} ({counts[nxt]} lines) replaces {dead}")
+            except Exception as e:
+                print(f"spare {nxt} fetch failed: {e}")
+                per_source[nxt] = []
+                counts[nxt] = 0
+
+    out = {}
+    for name, _ in all_sources + [(r["spare"], "") for r in replaced]:
+        if name in stale:
+            continue
+        for host in per_source.get(name, []):
             if host not in out:
                 out[host] = {"source": name, "is_ip": bool(IP_RE.match(host))}
-        counts[name] = n
-        print(f"source {name}: {n} lines")
-    return out, counts
+    info = {"sources_state": state, "active_spares": active_spares,
+            "stale_sources": stale, "replaced_sources": replaced,
+            "spare_pool_left": len([n for n, _ in spares if n not in active_spares])}
+    return out, counts, info
 
 
 CTX = ssl.create_default_context()
@@ -204,7 +276,14 @@ def load_deny():
 
 
 def main():
-    cands, counts = parse_sources()
+    now0 = int(time.time())
+    prev_status = {}
+    if (ROOT / "status.json").exists():
+        try:
+            prev_status = json.loads((ROOT / "status.json").read_text())
+        except Exception:
+            prev_status = {}
+    cands, counts, src_info = collect_sources(prev_status, now0)
     deny = load_deny()
     denied = [h for h in cands if h in deny]
     for h in denied:
@@ -225,6 +304,7 @@ def main():
         "unique": len(cands),
         "tls_passed": len(passed),
         "denied": len(denied),
+        **src_info,
     }
     old = ROOT / "nodes.txt"
     old_n = len([l for l in old.read_text().splitlines() if l.strip()]) if old.exists() else 0
