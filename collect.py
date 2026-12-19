@@ -62,7 +62,7 @@ PUBLISH_N = 100      # 发布最快 100 条
 PROBE_MAX_MS = 500      # 探针延迟 500ms 以下才入围发布
 PROBE_BATCH = 110
 FRESH_BATCH = 15     # 每轮抽测已发布节点保鲜（占 110 额度内的 15 条）
-COUNTRY_CAP = 60     # 主清单单国上限，防单机房抖动大面积受影响
+COUNTRY_CAP = 30     # 主清单单国上限，防单机房抖动大面积受影响
 AUTO_DENY_FAILS = 3  # 探针连续测不通次数达到后自动拉黑
 AUTO_DENY_DAYS = 30  # 自动拉黑天数       # 每轮探针测速条数（110*2 探针=220 tests，额度 250/小时内；
                      # 全部 TLS 通过者不限数量轮换测，结果存 status.json 滚动积累）
