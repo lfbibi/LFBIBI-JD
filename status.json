@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T22:01:21Z",
+  "updated_at": "2026-12-20T23:00:34Z",
   "sources": {
     "qilin_ip": 40,
     "linglu-03": 121,
-    "vps789": 650,
+    "vps789": 649,
     "bestcf-domain": 84,
     "joname1": 101,
     "wetest": 17,
@@ -20,10 +20,10 @@
     "junzhen-unicom": 12,
     "svip-s": 37,
     "bestcf-mia": 20,
-    "love-ztm": 22
+    "love-ztm": 21
   },
-  "unique": 1986,
-  "tls_passed": 1818,
+  "unique": 1983,
+  "tls_passed": 1817,
   "denied": 8,
   "auto_deny": {
     "www.stheadline.com": 1800259157,
@@ -43,8 +43,8 @@
       "last_changed": 1797796339
     },
     "vps789": {
-      "hash": "abf614e13b2f48e6cf8840f1d787c73b",
-      "last_changed": 1797801107
+      "hash": "038680c2b51acd4551df4142d07fc3c1",
+      "last_changed": 1797807617
     },
     "bestcf-domain": {
       "hash": "ba79648a8ee7b52449d7cb3662a35a39",
@@ -59,8 +59,8 @@
       "last_changed": 1797804064
     },
     "ymyuuu": {
-      "hash": "e27aff571468062728d141aaaf045e51",
-      "last_changed": 1797801107
+      "hash": "6df5f1dae0e7da9c792d498143be378d",
+      "last_changed": 1797807617
     },
     "lancelot": {
       "hash": "24ce03912efedf21f914c8469143eb91",
@@ -111,8 +111,8 @@
       "last_changed": 1797804064
     },
     "love-ztm": {
-      "hash": "0434e1418035b0d4a6769fea12a7eb42",
-      "last_changed": 1797804064
+      "hash": "0516eee07e8cdfa50110cb77b4da0f23",
+      "last_changed": 1797807617
     }
   },
   "active_spares": [],
@@ -125,8 +125,8 @@
   },
   "newly_auto_denied": [],
   "probe_tested": 110,
-  "probe_passed": 110,
-  "probe_state_size": 974,
+  "probe_passed": 0,
+  "probe_state_size": 971,
   "probe_state": {
     "www.vastnovel.com": {
       "ms": 152,
@@ -6375,15 +6375,6 @@
       "probes": 2,
       "ts": 1797778842
     },
-    "161.117.181.127": {
-      "ms": 195,
-      "hist": [
-        195
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797782115
-    },
     "noc.one": {
       "ms": 203,
       "hist": [
@@ -8616,15 +8607,6 @@
       "probes": 2,
       "ts": 1797804081
     },
-    "178.105.164.161": {
-      "ms": 191,
-      "hist": [
-        191
-      ],
-      "colo": "CDG",
-      "probes": 2,
-      "ts": 1797804081
-    },
     "104.19.127.111": {
       "ms": 164,
       "hist": [
@@ -9138,15 +9120,6 @@
       "probes": 2,
       "ts": 1797804081
     },
-    "104.18.33.127": {
-      "ms": 52,
-      "hist": [
-        52
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797804081
-    },
     "104.18.179.233": {
       "ms": 173,
       "hist": [
@@ -9202,7 +9175,7 @@
       "ts": 1797804081
     }
   },
-  "probe_qualified": 858,
+  "probe_qualified": 855,
   "mode": "probe",
   "colo": {
     "香港": 30,
