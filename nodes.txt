@@ -93,8 +93,8 @@ www.speedtest.net:443#TG灵风-优选91
 top-fast.cf.3666888.xyz:443#TG灵风-优选93·日本东京
 ztl.ircf.space:443#TG灵风-优选94·美国西雅图
 wisepops.com:443#TG灵风-优选95·美国西雅图
-172.66.41.249:443#TG灵风-优选96·美国西雅图
-s.bookcdn.com:443#TG灵风-优选97·美国西雅图
-crushon.ai:443#TG灵风-优选98·美国西雅图
-23.106.152.119:443#TG灵风-优选99·美国洛杉矶
-glotgrx.com:443#TG灵风-优选100·美国西雅图
+s.bookcdn.com:443#TG灵风-优选96·美国西雅图
+crushon.ai:443#TG灵风-优选97·美国西雅图
+23.106.152.119:443#TG灵风-优选98·美国洛杉矶
+glotgrx.com:443#TG灵风-优选99·美国西雅图
+vinhomes.vn:443#TG灵风-优选100·美国西雅图
