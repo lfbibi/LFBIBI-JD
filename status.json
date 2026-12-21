@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:20:16Z",
+  "updated_at": "2026-12-21T06:18:25Z",
   "sources": {
     "qilin_ip": 39,
     "linglu-03": 132,
@@ -20,11 +20,19 @@
     "junzhen-unicom": 12,
     "svip-s": 37,
     "bestcf-mia": 18,
-    "love-ztm": 13
+    "love-ztm": 18,
+    "bestcf-vps789-top100": 102,
+    "bestcf-cfyes": 17,
+    "bestcf-domain-mini": 16,
+    "bestcf-ygkkk": 15,
+    "bestcf-qms": 9,
+    "jiechao": 10,
+    "bestcf-senflare-domain": 4,
+    "love-ztm-telecom": 3
   },
-  "unique": 1987,
-  "tls_passed": 1817,
-  "denied": 8,
+  "unique": 1464,
+  "tls_passed": 1396,
+  "denied": 5,
   "auto_deny": {
     "www.stheadline.com": 1800259157,
     "knaben.org": 1800259157,
@@ -59,8 +67,8 @@
       "last_changed": 1797826557
     },
     "ymyuuu": {
-      "hash": "a6763f663eaf9365a52299c6b530e6c8",
-      "last_changed": 1797830386
+      "hash": "f6bc2ff5fd2127c93e3d755d4aad87c6",
+      "last_changed": 1797833886
     },
     "lancelot": {
       "hash": "9dd71c323c5d709dd9728506889b811d",
@@ -111,14 +119,97 @@
       "last_changed": 1797826557
     },
     "love-ztm": {
-      "hash": "fe0b3df5cefb3deefbbab518c0279b7a",
-      "last_changed": 1797826557
+      "hash": "3cd595bd4849b5ff5d39a1ec4095666d",
+      "last_changed": 1797833886
+    },
+    "bestcf-vps789-top100": {
+      "hash": "c105e0a1b61f9c09cfdde1a738715781",
+      "last_changed": 1797833886
+    },
+    "bestcf-cfyes": {
+      "hash": "350902763f8fac3a47bc46ee75f21142",
+      "last_changed": 1797833886
+    },
+    "bestcf-domain-mini": {
+      "hash": "6d89b04f7bb387fc55774616d5ae5664",
+      "last_changed": 1797833886
+    },
+    "bestcf-ygkkk": {
+      "hash": "46031fa043ed1195e714cd22d51be7f9",
+      "last_changed": 1797833886
+    },
+    "bestcf-qms": {
+      "hash": "5b20dc4e939180add6922e9e0468e8ed",
+      "last_changed": 1797833886
+    },
+    "jiechao": {
+      "hash": "78916a9aecff9198a1c4aca5fe94143a",
+      "last_changed": 1797833886
+    },
+    "bestcf-senflare-domain": {
+      "hash": "e1a669f3457b42be6088daaff0b0a196",
+      "last_changed": 1797833886
+    },
+    "love-ztm-telecom": {
+      "hash": "d04ddfd8e2f0c90ea3b95f643af6f798",
+      "last_changed": 1797833886
     }
   },
-  "active_spares": [],
-  "stale_sources": [],
-  "replaced_sources": [],
-  "spare_pool_left": 8,
+  "active_spares": [
+    "bestcf-vps789-top100",
+    "bestcf-cfyes",
+    "bestcf-domain-mini",
+    "bestcf-ygkkk",
+    "bestcf-qms",
+    "jiechao",
+    "bestcf-senflare-domain",
+    "love-ztm-telecom"
+  ],
+  "stale_sources": [
+    "bestcf-domain",
+    "bestcf-domain-top",
+    "bestcf-domain-asia",
+    "bestcf-wuya",
+    "bestcf-luoli",
+    "bestcf-ircf",
+    "junzhen-telecom",
+    "junzhen-unicom"
+  ],
+  "replaced_sources": [
+    {
+      "dead": "bestcf-domain",
+      "spare": "bestcf-vps789-top100"
+    },
+    {
+      "dead": "bestcf-domain-top",
+      "spare": "bestcf-cfyes"
+    },
+    {
+      "dead": "bestcf-domain-asia",
+      "spare": "bestcf-domain-mini"
+    },
+    {
+      "dead": "bestcf-wuya",
+      "spare": "bestcf-ygkkk"
+    },
+    {
+      "dead": "bestcf-luoli",
+      "spare": "bestcf-qms"
+    },
+    {
+      "dead": "bestcf-ircf",
+      "spare": "jiechao"
+    },
+    {
+      "dead": "junzhen-telecom",
+      "spare": "bestcf-senflare-domain"
+    },
+    {
+      "dead": "junzhen-unicom",
+      "spare": "love-ztm-telecom"
+    }
+  ],
+  "spare_pool_left": 0,
   "fresh_retested": 15,
   "probe_fails": {
     "sbmd.5.9.f.6.a.2.8.f.0.7.4.0.1.0.0.2.ip6.arpa": 1
@@ -126,18 +217,19 @@
   "newly_auto_denied": [],
   "probe_tested": 110,
   "probe_passed": 110,
-  "probe_state_size": 1088,
+  "probe_state_size": 879,
   "probe_state": {
     "www.vastnovel.com": {
-      "ms": 152,
+      "ms": 68,
       "hist": [
         80,
         63,
-        152
+        152,
+        68
       ],
-      "colo": "SIN",
+      "colo": "HKG",
       "probes": 2,
-      "ts": 1797789626
+      "ts": 1797833905
     },
     "stores.staples.com": {
       "ms": 63,
@@ -435,16 +527,6 @@
       "colo": "HKG",
       "probes": 2,
       "ts": 1797793556
-    },
-    "www.sage.com": {
-      "ms": 2207,
-      "hist": [
-        66,
-        2207
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797702435
     },
     "yg6.ygkkk.dpdns.org": {
       "ms": 169,
@@ -927,27 +1009,17 @@
       "probes": 2,
       "ts": 1797731849
     },
-    "auctions.ihg.com.cn": {
-      "ms": 54,
-      "hist": [
-        106,
-        127,
-        54
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797811020
-    },
     "www.asda.com": {
-      "ms": 110,
+      "ms": 52,
       "hist": [
         99,
         112,
-        110
+        110,
+        52
       ],
-      "colo": "SIN",
+      "colo": "HKG",
       "probes": 2,
-      "ts": 1797789626
+      "ts": 1797833905
     },
     "store.ubi.com": {
       "ms": 77,
@@ -967,24 +1039,16 @@
       "probes": 2,
       "ts": 1797723929
     },
-    "162.159.199.1": {
-      "ms": 175,
-      "hist": [
-        175
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797775986
-    },
     "top-fast.cf.3666888.xyz": {
-      "ms": 152,
+      "ms": 59,
       "hist": [
         164,
-        152
+        152,
+        59
       ],
-      "colo": "NRT",
+      "colo": "HKG",
       "probes": 2,
-      "ts": 1797787207
+      "ts": 1797833905
     },
     "www.maricopa.edu": {
       "ms": 70,
@@ -1071,15 +1135,16 @@
       "ts": 1797787207
     },
     "yg13.ygkkk.dpdns.org": {
-      "ms": 114,
+      "ms": 52,
       "hist": [
         63,
         77,
-        114
+        114,
+        52
       ],
-      "colo": "SIN",
+      "colo": "HKG",
       "probes": 2,
-      "ts": 1797789626
+      "ts": 1797833905
     },
     "saas.sin.fan": {
       "ms": 246,
@@ -1099,26 +1164,18 @@
       "probes": 2,
       "ts": 1797723929
     },
-    "www.mc.js.cool": {
-      "ms": 79,
-      "hist": [
-        79
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797702435
-    },
     "cf1s.cf.3666888.xyz": {
-      "ms": 54,
+      "ms": 38,
       "hist": [
         55,
         38,
         53,
-        54
+        54,
+        38
       ],
       "colo": "HKG",
       "probes": 2,
-      "ts": 1797796356
+      "ts": 1797833905
     },
     "login.rockwellautomation.com": {
       "ms": 80,
@@ -1140,15 +1197,6 @@
       "colo": "HKG",
       "probes": 2,
       "ts": 1797811020
-    },
-    "bluehost.com": {
-      "ms": 172,
-      "hist": [
-        172
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797713544
     },
     "zj.7star.eu.cc": {
       "ms": 106,
@@ -1333,24 +1381,6 @@
       "probes": 2,
       "ts": 1797713544
     },
-    "lt.1930812.xyz": {
-      "ms": 179,
-      "hist": [
-        179
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797702435
-    },
-    "kick.com": {
-      "ms": 175,
-      "hist": [
-        175
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797702435
-    },
     "sanwang.cf.3666888.xyz": {
       "ms": 70,
       "hist": [
@@ -1421,15 +1451,6 @@
       "colo": "NRT",
       "probes": 2,
       "ts": 1797775986
-    },
-    "cf.090227.xyz": {
-      "ms": 167,
-      "hist": [
-        167
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797702435
     },
     "cfip-ct.stoeaves.us.ci": {
       "ms": 86,
@@ -1532,143 +1553,6 @@
       "probes": 2,
       "ts": 1797793556
     },
-    "cm.1.hhhhh.eu.org": {
-      "ms": 87,
-      "hist": [
-        87
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797729572
-    },
-    "qms.2.hhhhh.eu.org": {
-      "ms": 203,
-      "hist": [
-        203
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797720537
-    },
-    "reclameaqui.com.br": {
-      "ms": 68,
-      "hist": [
-        56,
-        70,
-        68
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797787207
-    },
-    "rgstatic.net": {
-      "ms": 246,
-      "hist": [
-        246
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797723929
-    },
-    "myuplink.com": {
-      "ms": 78,
-      "hist": [
-        78
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797720537
-    },
-    "dx.5.hhhhh.eu.org": {
-      "ms": 106,
-      "hist": [
-        67,
-        106
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797751162
-    },
-    "cm.hhhhh.eu.org": {
-      "ms": 154,
-      "hist": [
-        154
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797702435
-    },
-    "openai.1.hhhhh.eu.org": {
-      "ms": 52,
-      "hist": [
-        65,
-        57,
-        55,
-        52
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797817742
-    },
-    "wto.hhhhh.eu.org": {
-      "ms": 170,
-      "hist": [
-        170
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797713544
-    },
-    "crunchyroll.com": {
-      "ms": 244,
-      "hist": [
-        244
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797720537
-    },
-    "sy.hhhhh.eu.org": {
-      "ms": 79,
-      "hist": [
-        54,
-        64,
-        65,
-        79
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797811020
-    },
-    "deliveryhero.net": {
-      "ms": 63,
-      "hist": [
-        145,
-        63
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797826575
-    },
-    "the-ozone-project.com": {
-      "ms": 244,
-      "hist": [
-        244
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797723929
-    },
-    "blinkit.com": {
-      "ms": 1177,
-      "hist": [
-        100,
-        1177
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797753717
-    },
     "156.245.236.112": {
       "ms": 57,
       "hist": [
@@ -1680,338 +1564,6 @@
       "colo": "TPE",
       "probes": 2,
       "ts": 1797804081
-    },
-    "adskeeper.com": {
-      "ms": 86,
-      "hist": [
-        66,
-        134,
-        86
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797804081
-    },
-    "www.nike.qa": {
-      "ms": 54,
-      "hist": [
-        66,
-        129,
-        54
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797796356
-    },
-    "www.airasia.com": {
-      "ms": 165,
-      "hist": [
-        149,
-        165
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797826575
-    },
-    "iherb.com": {
-      "ms": 169,
-      "hist": [
-        85,
-        169,
-        169
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797826575
-    },
-    "chotot.com": {
-      "ms": 168,
-      "hist": [
-        56,
-        180,
-        168
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797826575
-    },
-    "advantech.com": {
-      "ms": 1196,
-      "hist": [
-        161,
-        1196
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797778842
-    },
-    "hollywoodbets.net": {
-      "ms": 65,
-      "hist": [
-        105,
-        65
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797735519
-    },
-    "rovio.com": {
-      "ms": 227,
-      "hist": [
-        163,
-        227
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797782115
-    },
-    "www.allianz.co.th": {
-      "ms": 69,
-      "hist": [
-        66,
-        100,
-        83,
-        69
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797767430
-    },
-    "www.lacoste.qa": {
-      "ms": 165,
-      "hist": [
-        67,
-        173,
-        165
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797826575
-    },
-    "openai.2.hhhhh.eu.org": {
-      "ms": 51,
-      "hist": [
-        86,
-        51
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797729572
-    },
-    "7games.bet.br": {
-      "ms": 214,
-      "hist": [
-        165,
-        214
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "dx.hhhhh.eu.org": {
-      "ms": 200,
-      "hist": [
-        68,
-        175,
-        200
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797745958
-    },
-    "openai.hhhhh.eu.org": {
-      "ms": 59,
-      "hist": [
-        78,
-        63,
-        59
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "maxon.net": {
-      "ms": 124,
-      "hist": [
-        69,
-        83,
-        63,
-        166,
-        124
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797830416
-    },
-    "3cx.us": {
-      "ms": 67,
-      "hist": [
-        84,
-        67
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797729572
-    },
-    "1xbet.com": {
-      "ms": 168,
-      "hist": [
-        79,
-        173,
-        168
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797830416
-    },
-    "70mai.store": {
-      "ms": 1162,
-      "hist": [
-        160,
-        1162
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797775986
-    },
-    "yesstyle.com": {
-      "ms": 172,
-      "hist": [
-        166,
-        172
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "fossilchina.cn": {
-      "ms": 148,
-      "hist": [
-        69,
-        150,
-        148
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797817742
-    },
-    "hwb.ircf.space": {
-      "ms": 168,
-      "hist": [
-        165,
-        168
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "leyun.cloud": {
-      "ms": 148,
-      "hist": [
-        81,
-        148,
-        148
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797822626
-    },
-    "lt.3.hhhhh.eu.org": {
-      "ms": 165,
-      "hist": [
-        50,
-        167,
-        165
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797822626
-    },
-    "pipedrive.com": {
-      "ms": 172,
-      "hist": [
-        158,
-        172
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797775986
-    },
-    "lalamove.com": {
-      "ms": 174,
-      "hist": [
-        163,
-        174
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797787207
-    },
-    "snowflakecomputing.com": {
-      "ms": 247,
-      "hist": [
-        163,
-        247
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797787207
-    },
-    "qms.hhhhh.eu.org": {
-      "ms": 274,
-      "hist": [
-        69,
-        168,
-        274
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797826575
-    },
-    "sy.2.hhhhh.eu.org": {
-      "ms": 60,
-      "hist": [
-        87,
-        146,
-        60
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797822626
-    },
-    "shrinetheme.com": {
-      "ms": 240,
-      "hist": [
-        166,
-        240
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "www.victoriassecretbeauty.co.th": {
-      "ms": 82,
-      "hist": [
-        74,
-        51,
-        46,
-        89,
-        82
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797811020
-    },
-    "qms.1.hhhhh.eu.org": {
-      "ms": 163,
-      "hist": [
-        65,
-        164,
-        163
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797822626
     },
     "chinatelecom.youxuan.zmxf.cc.cd": {
       "ms": 171,
@@ -2034,136 +1586,6 @@
       "probes": 2,
       "ts": 1797720537
     },
-    "wto.2.hhhhh.eu.org": {
-      "ms": 172,
-      "hist": [
-        82,
-        170,
-        172
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797826575
-    },
-    "www.dbs.com": {
-      "ms": 145,
-      "hist": [
-        70,
-        67,
-        69,
-        145
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797796356
-    },
-    "cm.2.hhhhh.eu.org": {
-      "ms": 81,
-      "hist": [
-        70,
-        71,
-        81
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797767430
-    },
-    "crushon.ai": {
-      "ms": 152,
-      "hist": [
-        165,
-        152
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "ralphlauren.com.sg": {
-      "ms": 196,
-      "hist": [
-        79,
-        169,
-        196
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797826575
-    },
-    "4.240.110.47": {
-      "ms": 105,
-      "hist": [
-        108,
-        128,
-        127,
-        105
-      ],
-      "colo": "BOM",
-      "probes": 2,
-      "ts": 1797804081
-    },
-    "a-ads.com": {
-      "ms": 185,
-      "hist": [
-        185
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797706751
-    },
-    "idealmedia.io": {
-      "ms": 166,
-      "hist": [
-        166
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797706751
-    },
-    "cybersource.com": {
-      "ms": 214,
-      "hist": [
-        214
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797706751
-    },
-    "action1.com": {
-      "ms": 198,
-      "hist": [
-        198
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797706751
-    },
-    "fnv.ircf.space": {
-      "ms": 187,
-      "hist": [
-        187
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797706751
-    },
-    "doosan.com": {
-      "ms": 205,
-      "hist": [
-        205
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797706751
-    },
-    "rsp.ircf.space": {
-      "ms": 173,
-      "hist": [
-        173
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797706751
-    },
     "45.192.243.73": {
       "ms": 1124,
       "hist": [
@@ -2173,15 +1595,6 @@
       "colo": "NRT",
       "probes": 2,
       "ts": 1797745958
-    },
-    "sportngin.com": {
-      "ms": 183,
-      "hist": [
-        183
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797706751
     },
     "115.1.222.80": {
       "ms": 73,
@@ -2194,163 +1607,6 @@
       "colo": "SEA",
       "probes": 2,
       "ts": 1797804081
-    },
-    "rona.ca": {
-      "ms": 163,
-      "hist": [
-        163
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797709850
-    },
-    "bp.2.hhhhh.eu.org": {
-      "ms": 231,
-      "hist": [
-        231
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797709850
-    },
-    "orangeclickmedia.com": {
-      "ms": 174,
-      "hist": [
-        153,
-        174
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797767430
-    },
-    "adexchangerapid.com": {
-      "ms": 220,
-      "hist": [
-        220
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797709850
-    },
-    "drivewealth.com": {
-      "ms": 245,
-      "hist": [
-        245
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797709850
-    },
-    "artixlinux.org": {
-      "ms": 219,
-      "hist": [
-        219
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797709850
-    },
-    "3cx.com": {
-      "ms": 101,
-      "hist": [
-        75,
-        101
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "cm.cloudflare.byoip.top": {
-      "ms": 172,
-      "hist": [
-        149,
-        172
-      ],
-      "colo": "SEA",
-      "probes": 1,
-      "ts": 1797751162
-    },
-    "loggi.com": {
-      "ms": 241,
-      "hist": [
-        241
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797709850
-    },
-    "www.yata.hk": {
-      "ms": 184,
-      "hist": [
-        184
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797709850
-    },
-    "oaistatic.com": {
-      "ms": 246,
-      "hist": [
-        246
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797723929
-    },
-    "rootlake.io": {
-      "ms": 214,
-      "hist": [
-        214
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797723929
-    },
-    "mattermost.com": {
-      "ms": 171,
-      "hist": [
-        162,
-        171
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797778842
-    },
-    "xxxviijmp.com": {
-      "ms": 222,
-      "hist": [
-        222
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797723929
-    },
-    "shop.glico.com": {
-      "ms": 238,
-      "hist": [
-        238
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797723929
-    },
-    "moonactive.net": {
-      "ms": 173,
-      "hist": [
-        173
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797723929
-    },
-    "adsbexchange.com": {
-      "ms": 195,
-      "hist": [
-        195
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797723929
     },
     "165.154.194.32": {
       "ms": 336,
@@ -2371,17 +1627,6 @@
       "colo": "HKG",
       "probes": 2,
       "ts": 1797804081
-    },
-    "43.161.228.229": {
-      "ms": 17,
-      "hist": [
-        57,
-        29,
-        17
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
     },
     "34.81.27.246": {
       "ms": 7390,
@@ -2476,51 +1721,6 @@
       "probes": 2,
       "ts": 1797742655
     },
-    "vizio.com": {
-      "ms": 164,
-      "hist": [
-        164
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797742655
-    },
-    "cu.cloudflare.byoip.top": {
-      "ms": 171,
-      "hist": [
-        171
-      ],
-      "colo": "SEA",
-      "probes": 1,
-      "ts": 1797742655
-    },
-    "ad4m.at": {
-      "ms": 201,
-      "hist": [
-        201
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797742655
-    },
-    "www.samsungbiologics.com": {
-      "ms": 1201,
-      "hist": [
-        1201
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797745958
-    },
-    "abgxefe.com.tr": {
-      "ms": 211,
-      "hist": [
-        211
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797745958
-    },
     "api.producthunt.com": {
       "ms": 214,
       "hist": [
@@ -2550,24 +1750,6 @@
       "probes": 2,
       "ts": 1797804081
     },
-    "ptk.ircf.space": {
-      "ms": 182,
-      "hist": [
-        182
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797745958
-    },
-    "polestar.com": {
-      "ms": 175,
-      "hist": [
-        175
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797745958
-    },
     "youxuan.cf.636949.xyz": {
       "ms": 63,
       "hist": [
@@ -2578,15 +1760,6 @@
       "colo": "HKG",
       "probes": 2,
       "ts": 1797822626
-    },
-    "appsolve.io": {
-      "ms": 2243,
-      "hist": [
-        2243
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797745958
     },
     "173.245.49.194": {
       "ms": 174,
@@ -2606,15 +1779,6 @@
       "probes": 2,
       "ts": 1797745958
     },
-    "pfizer.com.hk": {
-      "ms": 216,
-      "hist": [
-        216
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797745958
-    },
     "test2.509666.xyz": {
       "ms": 214,
       "hist": [
@@ -2624,15 +1788,6 @@
       "colo": "SIN",
       "probes": 2,
       "ts": 1797763896
-    },
-    "bab.la": {
-      "ms": 168,
-      "hist": [
-        168
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797745958
     },
     "mokeedev.com": {
       "ms": 190,
@@ -2658,15 +1813,6 @@
         189
       ],
       "colo": "LAX",
-      "probes": 2,
-      "ts": 1797745958
-    },
-    "mycareer.verizon.com": {
-      "ms": 256,
-      "hist": [
-        256
-      ],
-      "colo": "SJC",
       "probes": 2,
       "ts": 1797745958
     },
@@ -2707,15 +1853,6 @@
       "probes": 2,
       "ts": 1797745958
     },
-    "sht.ircf.space": {
-      "ms": 173,
-      "hist": [
-        173
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797745958
-    },
     "8.219.195.31": {
       "ms": 211,
       "hist": [
@@ -2740,35 +1877,6 @@
         179
       ],
       "colo": "SJC",
-      "probes": 2,
-      "ts": 1797751162
-    },
-    "squareup.com": {
-      "ms": 253,
-      "hist": [
-        253
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797751162
-    },
-    "batdongsan.com.vn": {
-      "ms": 49,
-      "hist": [
-        62,
-        139,
-        49
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797817742
-    },
-    "comix.to": {
-      "ms": 220,
-      "hist": [
-        220
-      ],
-      "colo": "SEA",
       "probes": 2,
       "ts": 1797751162
     },
@@ -2808,15 +1916,6 @@
       "probes": 2,
       "ts": 1797753717
     },
-    "blcdog.com": {
-      "ms": 254,
-      "hist": [
-        254
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797753717
-    },
     "kniu.cc": {
       "ms": 181,
       "hist": [
@@ -2844,15 +1943,6 @@
       "probes": 2,
       "ts": 1797753717
     },
-    "psm.ircf.space": {
-      "ms": 171,
-      "hist": [
-        171
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797753717
-    },
     "lmt.mom": {
       "ms": 225,
       "hist": [
@@ -2861,17 +1951,6 @@
       "colo": "SEA",
       "probes": 2,
       "ts": 1797753717
-    },
-    "090.hhhhh.eu.org": {
-      "ms": 50,
-      "hist": [
-        67,
-        78,
-        50
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797817742
     },
     "opencode.ai": {
       "ms": 1167,
@@ -2891,24 +1970,6 @@
       "colo": "HKG",
       "probes": 2,
       "ts": 1797822626
-    },
-    "myworkday.com": {
-      "ms": 1202,
-      "hist": [
-        1202
-      ],
-      "colo": "PDX",
-      "probes": 2,
-      "ts": 1797753717
-    },
-    "www.pcone.com.tw": {
-      "ms": 215,
-      "hist": [
-        215
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797753717
     },
     "blog.cloudflare.com": {
       "ms": 255,
@@ -2937,25 +1998,16 @@
       "probes": 2,
       "ts": 1797753717
     },
-    "sy.1.hhhhh.eu.org": {
-      "ms": 131,
-      "hist": [
-        98,
-        131
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797789626
-    },
     "cdn.2158.cc": {
-      "ms": 105,
+      "ms": 169,
       "hist": [
         102,
-        105
+        105,
+        169
       ],
       "colo": "SIN",
       "probes": 2,
-      "ts": 1797789626
+      "ts": 1797833905
     },
     "cf.vvhan.com": {
       "ms": 53,
@@ -2967,30 +2019,12 @@
       "probes": 2,
       "ts": 1797787207
     },
-    "lt.hhhhh.eu.org": {
-      "ms": 176,
-      "hist": [
-        176
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797753717
-    },
     "yg3.ygkkk.dpdns.org": {
       "ms": 212,
       "hist": [
         212
       ],
       "colo": "SEA",
-      "probes": 2,
-      "ts": 1797753717
-    },
-    "edion.co.jp": {
-      "ms": 240,
-      "hist": [
-        240
-      ],
-      "colo": "LAX",
       "probes": 2,
       "ts": 1797753717
     },
@@ -3021,48 +2055,12 @@
       "probes": 2,
       "ts": 1797753717
     },
-    "camperandnicholsons.com": {
-      "ms": 178,
-      "hist": [
-        178
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797753717
-    },
-    "r2.dev": {
-      "ms": 1184,
-      "hist": [
-        1184
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797753717
-    },
     "www.xiaoshuofen.com": {
       "ms": 164,
       "hist": [
         164
       ],
       "colo": "SIN",
-      "probes": 2,
-      "ts": 1797753717
-    },
-    "axiom.trade": {
-      "ms": 185,
-      "hist": [
-        185
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797753717
-    },
-    "8-lives-cat.io": {
-      "ms": 212,
-      "hist": [
-        212
-      ],
-      "colo": "LAX",
       "probes": 2,
       "ts": 1797753717
     },
@@ -3083,15 +2081,6 @@
         204
       ],
       "colo": "SJC",
-      "probes": 2,
-      "ts": 1797753717
-    },
-    "mgln.ai": {
-      "ms": 219,
-      "hist": [
-        219
-      ],
-      "colo": "SEA",
       "probes": 2,
       "ts": 1797753717
     },
@@ -3152,15 +2141,6 @@
       "probes": 2,
       "ts": 1797753717
     },
-    "creativecommons.org": {
-      "ms": 234,
-      "hist": [
-        234
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797753717
-    },
     "jobsdb.com": {
       "ms": 286,
       "hist": [
@@ -3188,16 +2168,6 @@
       "probes": 2,
       "ts": 1797753717
     },
-    "setapp.com": {
-      "ms": 1048,
-      "hist": [
-        59,
-        1048
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797782115
-    },
     "hfqek.cf.3666888.xyz": {
       "ms": 73,
       "hist": [
@@ -3215,24 +2185,6 @@
         194
       ],
       "colo": "HAM",
-      "probes": 2,
-      "ts": 1797753717
-    },
-    "s0eb4aly.com": {
-      "ms": 1176,
-      "hist": [
-        1176
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797753717
-    },
-    "k-words.io": {
-      "ms": 211,
-      "hist": [
-        211
-      ],
-      "colo": "SEA",
       "probes": 2,
       "ts": 1797753717
     },
@@ -3272,15 +2224,6 @@
       "probes": 2,
       "ts": 1797753717
     },
-    "getelevar.com": {
-      "ms": 1194,
-      "hist": [
-        1194
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797753717
-    },
     "academy.mastercard.com": {
       "ms": 179,
       "hist": [
@@ -3290,39 +2233,12 @@
       "probes": 2,
       "ts": 1797753717
     },
-    "www.wilshire.com": {
-      "ms": 174,
-      "hist": [
-        174
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797753717
-    },
-    "o2online.de": {
-      "ms": 1203,
-      "hist": [
-        1203
-      ],
-      "colo": "MAD",
-      "probes": 2,
-      "ts": 1797753717
-    },
     "53.fs1.hubspotusercontent-na1.net": {
       "ms": 181,
       "hist": [
         181
       ],
       "colo": "SIN",
-      "probes": 2,
-      "ts": 1797753717
-    },
-    "youappi.com": {
-      "ms": 1184,
-      "hist": [
-        1184
-      ],
-      "colo": "LAX",
       "probes": 2,
       "ts": 1797753717
     },
@@ -3362,15 +2278,6 @@
       "probes": 2,
       "ts": 1797757119
     },
-    "overflow.biz": {
-      "ms": 260,
-      "hist": [
-        260
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797757119
-    },
     "china-mobile.cname.cloudflare.468123.xyz": {
       "ms": 182,
       "hist": [
@@ -3379,34 +2286,6 @@
       "colo": "SIN",
       "probes": 2,
       "ts": 1797757119
-    },
-    "www.minorhotels.com": {
-      "ms": 255,
-      "hist": [
-        255
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797757119
-    },
-    "thscprts.com": {
-      "ms": 252,
-      "hist": [
-        252
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797757119
-    },
-    "lt.4.hhhhh.eu.org": {
-      "ms": 60,
-      "hist": [
-        144,
-        60
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797793556
     },
     "debot.ai": {
       "ms": 193,
@@ -3454,24 +2333,6 @@
       "probes": 2,
       "ts": 1797757119
     },
-    "radar.io": {
-      "ms": 167,
-      "hist": [
-        167
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797757119
-    },
-    "yd.2.hhhhh.eu.org": {
-      "ms": 208,
-      "hist": [
-        208
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797757119
-    },
     "cf.cooteep.com": {
       "ms": 7372,
       "hist": [
@@ -3488,15 +2349,6 @@
         173
       ],
       "colo": "SJC",
-      "probes": 2,
-      "ts": 1797757119
-    },
-    "atc.ircf.space": {
-      "ms": 179,
-      "hist": [
-        179
-      ],
-      "colo": "SIN",
       "probes": 2,
       "ts": 1797757119
     },
@@ -3554,28 +2406,10 @@
       "probes": 2,
       "ts": 1797757119
     },
-    "api-sports.io": {
-      "ms": 201,
-      "hist": [
-        201
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797757119
-    },
     "scalacube.com": {
       "ms": 203,
       "hist": [
         203
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797757119
-    },
-    "www.buy123.com.tw": {
-      "ms": 207,
-      "hist": [
-        207
       ],
       "colo": "LAX",
       "probes": 2,
@@ -3587,24 +2421,6 @@
         172
       ],
       "colo": "LAX",
-      "probes": 2,
-      "ts": 1797757119
-    },
-    "pixieset.com": {
-      "ms": 168,
-      "hist": [
-        168
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797757119
-    },
-    "lt.2.hhhhh.eu.org": {
-      "ms": 247,
-      "hist": [
-        247
-      ],
-      "colo": "FRA",
       "probes": 2,
       "ts": 1797757119
     },
@@ -3653,15 +2469,6 @@
       "probes": 2,
       "ts": 1797757119
     },
-    "9hits.com": {
-      "ms": 211,
-      "hist": [
-        211
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797757119
-    },
     "emos.best": {
       "ms": 176,
       "hist": [
@@ -3707,24 +2514,6 @@
       "probes": 2,
       "ts": 1797757119
     },
-    "myquickcloud.com": {
-      "ms": 251,
-      "hist": [
-        251
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797757119
-    },
-    "6sense.com": {
-      "ms": 179,
-      "hist": [
-        179
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797760399
-    },
     "162.159.198.1": {
       "ms": 170,
       "hist": [
@@ -3752,48 +2541,12 @@
       "probes": 1,
       "ts": 1797760399
     },
-    "www.toysrus.co.th": {
-      "ms": 185,
-      "hist": [
-        185
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797760399
-    },
     "cloudflaremirrors.com": {
       "ms": 1196,
       "hist": [
         1196
       ],
       "colo": "LAX",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "blismedia.com": {
-      "ms": 240,
-      "hist": [
-        240
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "mail-archive.com": {
-      "ms": 195,
-      "hist": [
-        195
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "e-n-c-r-y-p-t.net": {
-      "ms": 266,
-      "hist": [
-        266
-      ],
-      "colo": "SEA",
       "probes": 2,
       "ts": 1797760399
     },
@@ -3830,33 +2583,6 @@
         194
       ],
       "colo": "TPE",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "getrockerbox.com": {
-      "ms": 1158,
-      "hist": [
-        1158
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "www.researchgate.net": {
-      "ms": 167,
-      "hist": [
-        167
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "cloudpath.live": {
-      "ms": 218,
-      "hist": [
-        218
-      ],
-      "colo": "LAX",
       "probes": 2,
       "ts": 1797760399
     },
@@ -3907,15 +2633,6 @@
       "probes": 2,
       "ts": 1797760399
     },
-    "turo.com": {
-      "ms": 177,
-      "hist": [
-        177
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797760399
-    },
     "cloudflare-ip.mofashi.ltd": {
       "ms": 167,
       "hist": [
@@ -3940,15 +2657,6 @@
         170
       ],
       "colo": "LAX",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "leadconnectorhq.com": {
-      "ms": 254,
-      "hist": [
-        254
-      ],
-      "colo": "SIN",
       "probes": 2,
       "ts": 1797760399
     },
@@ -3989,24 +2697,6 @@
       "probes": 2,
       "ts": 1797796356
     },
-    "lightboxcdn.com": {
-      "ms": 183,
-      "hist": [
-        183
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "ikea.com": {
-      "ms": 1170,
-      "hist": [
-        1170
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797760399
-    },
     "cloudflare.tv": {
       "ms": 243,
       "hist": [
@@ -4016,31 +2706,12 @@
       "probes": 2,
       "ts": 1797760399
     },
-    "www.bumrungrad.com": {
-      "ms": 163,
-      "hist": [
-        163,
-        163
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797811020
-    },
     "sharray.net": {
       "ms": 257,
       "hist": [
         257
       ],
       "colo": "HKG",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "proxiesfood.com": {
-      "ms": 220,
-      "hist": [
-        220
-      ],
-      "colo": "AMS",
       "probes": 2,
       "ts": 1797760399
     },
@@ -4053,16 +2724,6 @@
       "probes": 2,
       "ts": 1797760399
     },
-    "www.police.uk": {
-      "ms": 374,
-      "hist": [
-        50,
-        374
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797793556
-    },
     "www.spacex.com": {
       "ms": 245,
       "hist": [
@@ -4072,24 +2733,16 @@
       "probes": 2,
       "ts": 1797760399
     },
-    "woodsbagot.com": {
-      "ms": 241,
-      "hist": [
-        241
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797760399
-    },
     "yfvsdf.cf.3666888.xyz": {
-      "ms": 56,
+      "ms": 109,
       "hist": [
         59,
-        56
+        56,
+        109
       ],
       "colo": "HKG",
       "probes": 2,
-      "ts": 1797796356
+      "ts": 1797833905
     },
     "sg.cf.3666888.xyz": {
       "ms": 69,
@@ -4100,24 +2753,6 @@
       "colo": "HKG",
       "probes": 2,
       "ts": 1797796356
-    },
-    "ipstack.com": {
-      "ms": 181,
-      "hist": [
-        181
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "ad-delivery.net": {
-      "ms": 182,
-      "hist": [
-        182
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797760399
     },
     "salaryexpert.com": {
       "ms": 193,
@@ -4138,14 +2773,15 @@
       "ts": 1797760399
     },
     "www.booki.top": {
-      "ms": 57,
+      "ms": 55,
       "hist": [
         60,
-        57
+        57,
+        55
       ],
       "colo": "HKG",
       "probes": 2,
-      "ts": 1797796356
+      "ts": 1797833905
     },
     "131.youxuan.cf.090227.xyz": {
       "ms": 178,
@@ -4165,51 +2801,6 @@
       "colo": "LAX",
       "probes": 2,
       "ts": 1797760399
-    },
-    "playsimple.games": {
-      "ms": 194,
-      "hist": [
-        194
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "visit.honeywell.com": {
-      "ms": 178,
-      "hist": [
-        178
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "thescore.com": {
-      "ms": 179,
-      "hist": [
-        179
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "lt.5.hhhhh.eu.org": {
-      "ms": 220,
-      "hist": [
-        220
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797760399
-    },
-    "ipv4.ircf.space": {
-      "ms": 1183,
-      "hist": [
-        1183
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797767430
     },
     "v.recipes": {
       "ms": 210,
@@ -4662,24 +3253,6 @@
       "probes": 2,
       "ts": 1797778842
     },
-    "www.tpg.com": {
-      "ms": 1264,
-      "hist": [
-        1264
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797778842
-    },
-    "162.159.193.1": {
-      "ms": 171,
-      "hist": [
-        171
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797778842
-    },
     "api2-ide.imgnxa.com": {
       "ms": 214,
       "hist": [
@@ -4707,15 +3280,6 @@
       "probes": 2,
       "ts": 1797778842
     },
-    "ln.edu.hk": {
-      "ms": 208,
-      "hist": [
-        208
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797778842
-    },
     "neko.cloudflaree.eu.org": {
       "ms": 174,
       "hist": [
@@ -4740,15 +3304,6 @@
         232
       ],
       "colo": "SEA",
-      "probes": 2,
-      "ts": 1797778842
-    },
-    "homecare.stryker.com": {
-      "ms": 245,
-      "hist": [
-        245
-      ],
-      "colo": "LAX",
       "probes": 2,
       "ts": 1797778842
     },
@@ -4785,15 +3340,6 @@
         222
       ],
       "colo": "SEA",
-      "probes": 2,
-      "ts": 1797778842
-    },
-    "cloudflare-eth.com": {
-      "ms": 181,
-      "hist": [
-        181
-      ],
-      "colo": "SJC",
       "probes": 2,
       "ts": 1797778842
     },
@@ -5176,15 +3722,6 @@
       "probes": 2,
       "ts": 1797778842
     },
-    "www.mskcc.org": {
-      "ms": 178,
-      "hist": [
-        178
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797778842
-    },
     "videodelivery.net": {
       "ms": 175,
       "hist": [
@@ -5350,203 +3887,15 @@
       "probes": 2,
       "ts": 1797787207
     },
-    "elfsight.com": {
-      "ms": 223,
-      "hist": [
-        223
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "maptiler.com": {
-      "ms": 164,
-      "hist": [
-        164
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
     "delta68.cf.090227.xyz": {
-      "ms": 55,
+      "ms": 65,
       "hist": [
-        55
+        55,
+        65
       ],
       "colo": "SIN",
       "probes": 1,
-      "ts": 1797789626
-    },
-    "ask.ircf.space": {
-      "ms": 1221,
-      "hist": [
-        1221
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "hpyrdr.com": {
-      "ms": 243,
-      "hist": [
-        243
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "adnz.co": {
-      "ms": 170,
-      "hist": [
-        170
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "ably.io": {
-      "ms": 217,
-      "hist": [
-        217
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "statsigcdn.com": {
-      "ms": 171,
-      "hist": [
-        171
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "www.razer.com": {
-      "ms": 173,
-      "hist": [
-        173
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "ssm.codes": {
-      "ms": 221,
-      "hist": [
-        221
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "betterstackdata.com": {
-      "ms": 214,
-      "hist": [
-        214
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "asu.edu": {
-      "ms": 172,
-      "hist": [
-        172
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "ipwho.is": {
-      "ms": 188,
-      "hist": [
-        188
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "sportradar.com": {
-      "ms": 244,
-      "hist": [
-        244
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "bids.ws": {
-      "ms": 714,
-      "hist": [
-        714
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "asurascans.com": {
-      "ms": 191,
-      "hist": [
-        191
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "trafficstars.com": {
-      "ms": 179,
-      "hist": [
-        179
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "2markers.com": {
-      "ms": 216,
-      "hist": [
-        216
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "www.aeon.info": {
-      "ms": 166,
-      "hist": [
-        166
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "yd.5.hhhhh.eu.org": {
-      "ms": 191,
-      "hist": [
-        191
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "104.com.tw": {
-      "ms": 170,
-      "hist": [
-        170
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "baidu.co.cz": {
-      "ms": 209,
-      "hist": [
-        209
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
+      "ts": 1797833905
     },
     "mail.zrf.me": {
       "ms": 153,
@@ -5557,653 +3906,15 @@
       "probes": 2,
       "ts": 1797789626
     },
-    "qrscanner.live": {
-      "ms": 265,
-      "hist": [
-        265
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "bulbagarden.net": {
-      "ms": 215,
-      "hist": [
-        215
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "one2car.com": {
-      "ms": 247,
-      "hist": [
-        247
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "piano.io": {
-      "ms": 165,
-      "hist": [
-        165
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "termsfeed.com": {
-      "ms": 171,
-      "hist": [
-        171
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "mydramalist.com": {
-      "ms": 204,
-      "hist": [
-        204
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "media6degrees.com": {
-      "ms": 205,
-      "hist": [
-        205
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "news.cathaypacific.com": {
-      "ms": 192,
-      "hist": [
-        192
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "yd.4.hhhhh.eu.org": {
-      "ms": 157,
-      "hist": [
-        157
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "fyndiq.se": {
-      "ms": 174,
-      "hist": [
-        174
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "name.com": {
-      "ms": 1216,
-      "hist": [
-        1216
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "getepic.com": {
-      "ms": 205,
-      "hist": [
-        205
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "adbro.me": {
-      "ms": 741,
-      "hist": [
-        741
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "diesel.co.jp": {
-      "ms": 616,
-      "hist": [
-        616
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "anydesk.com": {
-      "ms": 686,
-      "hist": [
-        686
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "www.airpremia.com": {
-      "ms": 169,
-      "hist": [
-        169
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "jivetel.net": {
-      "ms": 185,
-      "hist": [
-        185
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "basescan.org": {
-      "ms": 190,
-      "hist": [
-        190
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "acsbapp.com": {
-      "ms": 183,
-      "hist": [
-        183
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "zabbix.com": {
-      "ms": 220,
-      "hist": [
-        220
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "adster.tech": {
-      "ms": 184,
-      "hist": [
-        184
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "mona.co": {
-      "ms": 171,
-      "hist": [
-        171
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "www.kia.com": {
-      "ms": 244,
-      "hist": [
-        244
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "wiki.gg": {
-      "ms": 566,
-      "hist": [
-        566
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "sift.com": {
-      "ms": 211,
-      "hist": [
-        211
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "ten.com": {
-      "ms": 172,
-      "hist": [
-        172
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "ay.delivery": {
-      "ms": 1213,
-      "hist": [
-        1213
-      ],
-      "colo": "AMS",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "ryn.ircf.space": {
-      "ms": 219,
-      "hist": [
-        219
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "playsimple.co": {
-      "ms": 170,
-      "hist": [
-        170
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "4dsply.com": {
-      "ms": 240,
-      "hist": [
-        240
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "deliveroo.com": {
-      "ms": 166,
-      "hist": [
-        166
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "freeipapi.com": {
-      "ms": 251,
-      "hist": [
-        251
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "dx.4.hhhhh.eu.org": {
-      "ms": 208,
-      "hist": [
-        208
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "loox.io": {
-      "ms": 198,
-      "hist": [
-        198
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "libsyn.com": {
-      "ms": 156,
-      "hist": [
-        156
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "nordpass.com": {
-      "ms": 547,
-      "hist": [
-        547
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "ubuntu.com.cn": {
-      "ms": 608,
-      "hist": [
-        608
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "adikteev.com": {
-      "ms": 165,
-      "hist": [
-        165
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "geode-sdk.org": {
-      "ms": 253,
-      "hist": [
-        253
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "adtidy.org": {
-      "ms": 172,
-      "hist": [
-        172
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "uplus.co.kr": {
-      "ms": 242,
-      "hist": [
-        242
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "postman.com": {
-      "ms": 369,
-      "hist": [
-        369
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "1111111.hhhhh.eu.org": {
-      "ms": 1158,
-      "hist": [
-        1158
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "lt.1.hhhhh.eu.org": {
-      "ms": 179,
-      "hist": [
-        179
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "footystats.org": {
-      "ms": 150,
-      "hist": [
-        150
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "adtarget.biz": {
-      "ms": 155,
-      "hist": [
-        155
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "smt.ircf.space": {
-      "ms": 172,
-      "hist": [
-        172
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "highspeedinternet.com": {
-      "ms": 599,
-      "hist": [
-        599
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "qualified.com": {
-      "ms": 633,
-      "hist": [
-        633
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "fruugo.com": {
-      "ms": 175,
-      "hist": [
-        175
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "www.vexere.com": {
-      "ms": 185,
-      "hist": [
-        185
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "rtl.ircf.space": {
-      "ms": 177,
-      "hist": [
-        177
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "store.sony.com.sg": {
-      "ms": 235,
-      "hist": [
-        235
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "geocomply.com": {
-      "ms": 241,
-      "hist": [
-        241
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "9gtb.com": {
-      "ms": 216,
-      "hist": [
-        216
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "www.mlb-korea.com": {
-      "ms": 166,
-      "hist": [
-        166
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "glotgrx.com": {
-      "ms": 162,
-      "hist": [
-        162
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "tomleemusic.com.hk": {
-      "ms": 270,
-      "hist": [
-        270
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "mbt.ircf.space": {
-      "ms": 189,
-      "hist": [
-        189
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "accel.li": {
-      "ms": 225,
-      "hist": [
-        225
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "converse.co.jp": {
-      "ms": 501,
-      "hist": [
-        501
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "dataimpulse.com": {
-      "ms": 206,
-      "hist": [
-        206
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "lochsofwhisky.com": {
-      "ms": 179,
-      "hist": [
-        179
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "ir.yuntongxun.com": {
-      "ms": 174,
-      "hist": [
-        174
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "mci.ircf.space": {
-      "ms": 184,
-      "hist": [
-        184
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "24smi.net": {
-      "ms": 230,
-      "hist": [
-        230
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "lipscore.com": {
-      "ms": 218,
-      "hist": [
-        218
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "tcrok62jdmd.cfd": {
-      "ms": 251,
-      "hist": [
-        251
-      ],
-      "colo": "LHR",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "mygaru.com": {
-      "ms": 228,
-      "hist": [
-        228
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "vinhomes.vn": {
-      "ms": 162,
-      "hist": [
-        162
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797789626
-    },
-    "qquing.net": {
-      "ms": 250,
-      "hist": [
-        250
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797789626
-    },
     "54.180.151.15": {
-      "ms": 95,
+      "ms": 97,
       "hist": [
-        95
+        95,
+        97
       ],
       "colo": "ICN",
       "probes": 2,
-      "ts": 1797793556
+      "ts": 1797833905
     },
     "34.81.235.161": {
       "ms": 191,
@@ -6233,22 +3944,24 @@
       "ts": 1797793556
     },
     "61.216.113.194": {
-      "ms": 41,
+      "ms": 1087,
       "hist": [
-        41
+        41,
+        1087
       ],
       "colo": "KHH",
       "probes": 2,
-      "ts": 1797793556
+      "ts": 1797833905
     },
     "52.193.226.127": {
-      "ms": 68,
+      "ms": 1196,
       "hist": [
-        68
+        68,
+        1196
       ],
       "colo": "NRT",
-      "probes": 1,
-      "ts": 1797793556
+      "probes": 2,
+      "ts": 1797833905
     },
     "152.67.126.254": {
       "ms": 303,
@@ -6269,13 +3982,14 @@
       "ts": 1797793556
     },
     "152.175.4.19": {
-      "ms": 58,
+      "ms": 67,
       "hist": [
-        58
+        58,
+        67
       ],
       "colo": "HKG",
       "probes": 2,
-      "ts": 1797793556
+      "ts": 1797833905
     },
     "188.166.231.184": {
       "ms": 340,
@@ -6340,136 +4054,10 @@
       "probes": 2,
       "ts": 1797793556
     },
-    "arca.live": {
-      "ms": 217,
-      "hist": [
-        217
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797793556
-    },
     "45.221.114.16": {
       "ms": 284,
       "hist": [
         284
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "beehiiv.com": {
-      "ms": 193,
-      "hist": [
-        193
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "ztl.ircf.space": {
-      "ms": 161,
-      "hist": [
-        161
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "rayobyte.com": {
-      "ms": 212,
-      "hist": [
-        212
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "wisepops.net": {
-      "ms": 147,
-      "hist": [
-        147
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "yd.3.hhhhh.eu.org": {
-      "ms": 165,
-      "hist": [
-        165
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "depop.com": {
-      "ms": 209,
-      "hist": [
-        209
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "superwall.me": {
-      "ms": 424,
-      "hist": [
-        424
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "maxmind.com": {
-      "ms": 198,
-      "hist": [
-        198
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "bisecthosting.com": {
-      "ms": 536,
-      "hist": [
-        536
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "umami.dev": {
-      "ms": 207,
-      "hist": [
-        207
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "maptons.com": {
-      "ms": 195,
-      "hist": [
-        195
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "2trk.info": {
-      "ms": 163,
-      "hist": [
-        163
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "afn.ircf.space": {
-      "ms": 207,
-      "hist": [
-        207
       ],
       "colo": "HKG",
       "probes": 2,
@@ -6499,24 +4087,6 @@
         321
       ],
       "colo": "SIN",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "wisepops.com": {
-      "ms": 161,
-      "hist": [
-        161
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "betterstack.com": {
-      "ms": 151,
-      "hist": [
-        151
-      ],
-      "colo": "SEA",
       "probes": 2,
       "ts": 1797793556
     },
@@ -6574,41 +4144,15 @@
       "probes": 2,
       "ts": 1797793556
     },
-    "playhubconnect.com": {
-      "ms": 151,
-      "hist": [
-        151
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "zbler.com": {
-      "ms": 237,
-      "hist": [
-        237
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797793556
-    },
-    "www.hongkongairport.com": {
-      "ms": 175,
-      "hist": [
-        175
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797793556
-    },
     "s.bookcdn.com": {
-      "ms": 161,
+      "ms": 165,
       "hist": [
-        161
+        161,
+        165
       ],
       "colo": "SEA",
       "probes": 2,
-      "ts": 1797793556
+      "ts": 1797833905
     },
     "esm.run": {
       "ms": 229,
@@ -6700,42 +4244,6 @@
       "probes": 2,
       "ts": 1797796356
     },
-    "adguard-dns.com": {
-      "ms": 605,
-      "hist": [
-        605
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797796356
-    },
-    "show-sb.com": {
-      "ms": 214,
-      "hist": [
-        214
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797796356
-    },
-    "www.hyundai.com": {
-      "ms": 164,
-      "hist": [
-        164
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797796356
-    },
-    "pages.dev": {
-      "ms": 239,
-      "hist": [
-        239
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797796356
-    },
     "dash.cloudflare.com": {
       "ms": 172,
       "hist": [
@@ -6751,33 +4259,6 @@
         171
       ],
       "colo": "HKG",
-      "probes": 2,
-      "ts": 1797796356
-    },
-    "shm.ircf.space": {
-      "ms": 165,
-      "hist": [
-        165
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797796356
-    },
-    "eu-1-id5-sync.com": {
-      "ms": 411,
-      "hist": [
-        411
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797796356
-    },
-    "lac.com.tw": {
-      "ms": 170,
-      "hist": [
-        170
-      ],
-      "colo": "LAX",
       "probes": 2,
       "ts": 1797796356
     },
@@ -6808,15 +4289,6 @@
       "probes": 2,
       "ts": 1797796356
     },
-    "crocs.com.vn": {
-      "ms": 168,
-      "hist": [
-        168
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1797796356
-    },
     "uptimerobot.com": {
       "ms": 203,
       "hist": [
@@ -6841,15 +4313,6 @@
         248
       ],
       "colo": "LHR",
-      "probes": 2,
-      "ts": 1797796356
-    },
-    "cloudflare-ech.com": {
-      "ms": 150,
-      "hist": [
-        150
-      ],
-      "colo": "SEA",
       "probes": 2,
       "ts": 1797796356
     },
@@ -6926,13 +4389,14 @@
       "ts": 1797796356
     },
     "172.64.152.94": {
-      "ms": 53,
+      "ms": 83,
       "hist": [
-        53
+        53,
+        83
       ],
       "colo": "HKG",
       "probes": 2,
-      "ts": 1797796356
+      "ts": 1797833905
     },
     "nodejs.org": {
       "ms": 166,
@@ -7156,15 +4620,6 @@
         165
       ],
       "colo": "SIN",
-      "probes": 2,
-      "ts": 1797817742
-    },
-    "affirm.com": {
-      "ms": 249,
-      "hist": [
-        249
-      ],
-      "colo": "FRA",
       "probes": 2,
       "ts": 1797817742
     },
@@ -8626,15 +6081,6 @@
       "probes": 2,
       "ts": 1797826575
     },
-    "vinted.fr": {
-      "ms": 200,
-      "hist": [
-        200
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797826575
-    },
     "172.64.158.241": {
       "ms": 68,
       "hist": [
@@ -8941,15 +6387,6 @@
       "probes": 2,
       "ts": 1797826575
     },
-    "13.231.221.179": {
-      "ms": 71,
-      "hist": [
-        71
-      ],
-      "colo": "NRT",
-      "probes": 2,
-      "ts": 1797826575
-    },
     "104.18.46.203": {
       "ms": 52,
       "hist": [
@@ -9064,15 +6501,6 @@
         162
       ],
       "colo": "HKG",
-      "probes": 2,
-      "ts": 1797826575
-    },
-    "156.154.245.83": {
-      "ms": 112,
-      "hist": [
-        112
-      ],
-      "colo": "NRT",
       "probes": 2,
       "ts": 1797826575
     },
@@ -9454,28 +6882,10 @@
       "probes": 2,
       "ts": 1797830416
     },
-    "scheels.com": {
-      "ms": 143,
-      "hist": [
-        143
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797830416
-    },
     "104.18.45.239": {
       "ms": 127,
       "hist": [
         127
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797830416
-    },
-    "trustvox.com.br": {
-      "ms": 141,
-      "hist": [
-        141
       ],
       "colo": "SIN",
       "probes": 2,
@@ -9517,24 +6927,6 @@
       "probes": 2,
       "ts": 1797830416
     },
-    "foodpanda.hk": {
-      "ms": 165,
-      "hist": [
-        165
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797830416
-    },
-    "www.emerson.com": {
-      "ms": 167,
-      "hist": [
-        167
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797830416
-    },
     "172.64.151.102": {
       "ms": 170,
       "hist": [
@@ -9568,15 +6960,6 @@
         69
       ],
       "colo": "SIN",
-      "probes": 2,
-      "ts": 1797830416
-    },
-    "104.19.158.157": {
-      "ms": 182,
-      "hist": [
-        182
-      ],
-      "colo": "HKG",
       "probes": 2,
       "ts": 1797830416
     },
@@ -9769,15 +7152,6 @@
       "probes": 2,
       "ts": 1797830416
     },
-    "xhamster1.desi": {
-      "ms": 236,
-      "hist": [
-        236
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797830416
-    },
     "www.vmware.com": {
       "ms": 119,
       "hist": [
@@ -9841,15 +7215,6 @@
       "probes": 2,
       "ts": 1797830416
     },
-    "chatra.io": {
-      "ms": 220,
-      "hist": [
-        220
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797830416
-    },
     "150.241.105.39": {
       "ms": 272,
       "hist": [
@@ -9877,30 +7242,12 @@
       "probes": 2,
       "ts": 1797830416
     },
-    "newsmarket.com.tw": {
-      "ms": 209,
-      "hist": [
-        209
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797830416
-    },
     "104.17.205.9": {
       "ms": 168,
       "hist": [
         168
       ],
       "colo": "LAX",
-      "probes": 2,
-      "ts": 1797830416
-    },
-    "104.17.169.165": {
-      "ms": 162,
-      "hist": [
-        162
-      ],
-      "colo": "HKG",
       "probes": 2,
       "ts": 1797830416
     },
@@ -9913,30 +7260,12 @@
       "probes": 2,
       "ts": 1797830416
     },
-    "bp.hhhhh.eu.org": {
-      "ms": 191,
-      "hist": [
-        191
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797830416
-    },
     "104.19.212.159": {
       "ms": 165,
       "hist": [
         165
       ],
       "colo": "LAX",
-      "probes": 2,
-      "ts": 1797830416
-    },
-    "loli.net": {
-      "ms": 240,
-      "hist": [
-        240
-      ],
-      "colo": "SEA",
       "probes": 2,
       "ts": 1797830416
     },
@@ -9973,15 +7302,6 @@
         167
       ],
       "colo": "HKG",
-      "probes": 2,
-      "ts": 1797830416
-    },
-    "www.aeon.com.hk": {
-      "ms": 1185,
-      "hist": [
-        1185
-      ],
-      "colo": "LHR",
       "probes": 2,
       "ts": 1797830416
     },
@@ -10057,24 +7377,6 @@
       "probes": 2,
       "ts": 1797830416
     },
-    "adx.ws": {
-      "ms": 211,
-      "hist": [
-        211
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797830416
-    },
-    "worldtimeserver.com": {
-      "ms": 233,
-      "hist": [
-        233
-      ],
-      "colo": "SEA",
-      "probes": 2,
-      "ts": 1797830416
-    },
     "141.101.121.167": {
       "ms": 165,
       "hist": [
@@ -10111,15 +7413,6 @@
       "probes": 2,
       "ts": 1797830416
     },
-    "adaptytech.com": {
-      "ms": 176,
-      "hist": [
-        176
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797830416
-    },
     "104.17.154.125": {
       "ms": 167,
       "hist": [
@@ -10129,28 +7422,10 @@
       "probes": 2,
       "ts": 1797830416
     },
-    "therarbg.to": {
-      "ms": 192,
-      "hist": [
-        192
-      ],
-      "colo": "AMS",
-      "probes": 2,
-      "ts": 1797830416
-    },
     "104.19.220.170": {
       "ms": 169,
       "hist": [
         169
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797830416
-    },
-    "mkh.ircf.space": {
-      "ms": 163,
-      "hist": [
-        163
       ],
       "colo": "LAX",
       "probes": 2,
@@ -10281,31 +7556,884 @@
       "colo": "SIN",
       "probes": 2,
       "ts": 1797830416
+    },
+    "161.117.181.127": {
+      "ms": 351,
+      "hist": [
+        351
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.19.154.238": {
+      "ms": 158,
+      "hist": [
+        158
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.32.89": {
+      "ms": 172,
+      "hist": [
+        172
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "www.sage.com": {
+      "ms": 168,
+      "hist": [
+        168
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "asia.877774.xyz": {
+      "ms": 173,
+      "hist": [
+        173
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "54.116.249.102": {
+      "ms": 96,
+      "hist": [
+        96
+      ],
+      "colo": "ICN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "194.87.47.165": {
+      "ms": 293,
+      "hist": [
+        293
+      ],
+      "colo": "PMO",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "198.41.208.54": {
+      "ms": 161,
+      "hist": [
+        161
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "198.41.209.208": {
+      "ms": 161,
+      "hist": [
+        161
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "13.230.247.88": {
+      "ms": 69,
+      "hist": [
+        69
+      ],
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.33.240": {
+      "ms": 55,
+      "hist": [
+        55
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.19.145.238": {
+      "ms": 172,
+      "hist": [
+        172
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "www.mc.js.cool": {
+      "ms": 68,
+      "hist": [
+        68
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.16.248.85": {
+      "ms": 1159,
+      "hist": [
+        1159
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "bestcf.030101.xyz": {
+      "ms": 243,
+      "hist": [
+        243
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "digitalocean.com": {
+      "ms": 171,
+      "hist": [
+        171
+      ],
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.46.37": {
+      "ms": 75,
+      "hist": [
+        75
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.33.208": {
+      "ms": 69,
+      "hist": [
+        69
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.16.150.221": {
+      "ms": 179,
+      "hist": [
+        179
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "gamebanana.com": {
+      "ms": 198,
+      "hist": [
+        198
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.19.148.188": {
+      "ms": 170,
+      "hist": [
+        170
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.242.57": {
+      "ms": 171,
+      "hist": [
+        171
+      ],
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "172.64.150.241": {
+      "ms": 164,
+      "hist": [
+        164
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.25.243.211": {
+      "ms": 172,
+      "hist": [
+        172
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.19.232.22": {
+      "ms": 200,
+      "hist": [
+        200
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "198.41.209.99": {
+      "ms": 173,
+      "hist": [
+        173
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "cloudflare.pay": {
+      "ms": 169,
+      "hist": [
+        169
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.56.210": {
+      "ms": 171,
+      "hist": [
+        171
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "play.mc.js.cool": {
+      "ms": 67,
+      "hist": [
+        67
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.1.167": {
+      "ms": 176,
+      "hist": [
+        176
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "www.jp.pima.gov": {
+      "ms": 240,
+      "hist": [
+        240
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "wppaunz.com": {
+      "ms": 168,
+      "hist": [
+        168
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.248.24": {
+      "ms": 170,
+      "hist": [
+        170
+      ],
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "lt.1930812.xyz": {
+      "ms": 61,
+      "hist": [
+        61
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "bestcfv4.030101.xyz": {
+      "ms": 1184,
+      "hist": [
+        1184
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.42.220": {
+      "ms": 63,
+      "hist": [
+        63
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "kick.com": {
+      "ms": 177,
+      "hist": [
+        177
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.17.229.144": {
+      "ms": 1205,
+      "hist": [
+        1205
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "virtualcommtraining.verizon.com": {
+      "ms": 1185,
+      "hist": [
+        1185
+      ],
+      "colo": "LHR",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.17.104.82": {
+      "ms": 170,
+      "hist": [
+        170
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "cfip.1323123.xyz": {
+      "ms": 210,
+      "hist": [
+        210
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "172.67.196.253": {
+      "ms": 244,
+      "hist": [
+        244
+      ],
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.17.223.38": {
+      "ms": 164,
+      "hist": [
+        164
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.19.32.6": {
+      "ms": 161,
+      "hist": [
+        161
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "help.kolet.com": {
+      "ms": 214,
+      "hist": [
+        214
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "ooo.0o0.ooo": {
+      "ms": 256,
+      "hist": [
+        256
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "162.159.193.81": {
+      "ms": 171,
+      "hist": [
+        171
+      ],
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.33.121": {
+      "ms": 63,
+      "hist": [
+        63
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "chrono24.com": {
+      "ms": 171,
+      "hist": [
+        171
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.21.117.205": {
+      "ms": 209,
+      "hist": [
+        209
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "sunkist.com": {
+      "ms": 170,
+      "hist": [
+        170
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "autz.org": {
+      "ms": 207,
+      "hist": [
+        207
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "172.64.83.70": {
+      "ms": 247,
+      "hist": [
+        247
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "162.159.255.223": {
+      "ms": 172,
+      "hist": [
+        172
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "172.64.146.139": {
+      "ms": 193,
+      "hist": [
+        193
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "172.64.144.90": {
+      "ms": 65,
+      "hist": [
+        65
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "172.67.190.94": {
+      "ms": 1267,
+      "hist": [
+        1267
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "172.64.144.170": {
+      "ms": 63,
+      "hist": [
+        63
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.249.178": {
+      "ms": 166,
+      "hist": [
+        166
+      ],
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "198.12.116.174": {
+      "ms": 192,
+      "hist": [
+        192
+      ],
+      "colo": "SEA",
+      "probes": 1,
+      "ts": 1797833905
+    },
+    "104.29.124.131": {
+      "ms": 235,
+      "hist": [
+        235
+      ],
+      "colo": "LHR",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "ovpnspider.com": {
+      "ms": 223,
+      "hist": [
+        223
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "8.35.211.186": {
+      "ms": 165,
+      "hist": [
+        165
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "cf.nyanya.moe": {
+      "ms": 275,
+      "hist": [
+        275
+      ],
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.35.121": {
+      "ms": 67,
+      "hist": [
+        67
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "cdn.204910.best": {
+      "ms": 240,
+      "hist": [
+        240
+      ],
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.17.102.99": {
+      "ms": 177,
+      "hist": [
+        177
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.17.104.164": {
+      "ms": 158,
+      "hist": [
+        158
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.17.174.18": {
+      "ms": 169,
+      "hist": [
+        169
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "172.64.151.64": {
+      "ms": 171,
+      "hist": [
+        171
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.17.108.234": {
+      "ms": 168,
+      "hist": [
+        168
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "59.22.41.78": {
+      "ms": 66,
+      "hist": [
+        66
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "kali.download": {
+      "ms": 161,
+      "hist": [
+        161
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.18.151.172": {
+      "ms": 165,
+      "hist": [
+        165
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "162.159.128.164": {
+      "ms": 239,
+      "hist": [
+        239
+      ],
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "bitsight.com": {
+      "ms": 151,
+      "hist": [
+        151
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "172.64.154.10": {
+      "ms": 45,
+      "hist": [
+        45
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "cdn.nodeimage.com": {
+      "ms": 206,
+      "hist": [
+        206
+      ],
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "www.zendesk.com": {
+      "ms": 244,
+      "hist": [
+        244
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "172.64.157.58": {
+      "ms": 60,
+      "hist": [
+        60
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.19.153.232": {
+      "ms": 158,
+      "hist": [
+        158
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.17.158.75": {
+      "ms": 1265,
+      "hist": [
+        1265
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.19.26.160": {
+      "ms": 173,
+      "hist": [
+        173
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "162.159.197.1": {
+      "ms": 1202,
+      "hist": [
+        1202
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "api-scout.reflexapi.net": {
+      "ms": 239,
+      "hist": [
+        239
+      ],
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.21.30.61": {
+      "ms": 217,
+      "hist": [
+        217
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "hy.aaw.qzz.io": {
+      "ms": 211,
+      "hist": [
+        211
+      ],
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "154.19.187.5": {
+      "ms": 1147,
+      "hist": [
+        1147
+      ],
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "162.159.234.83": {
+      "ms": 165,
+      "hist": [
+        165
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "v4.gh-proxy.org": {
+      "ms": 67,
+      "hist": [
+        67
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "api.gzcrtw.com": {
+      "ms": 244,
+      "hist": [
+        244
+      ],
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.16.206.12": {
+      "ms": 182,
+      "hist": [
+        182
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "104.19.235.13": {
+      "ms": 170,
+      "hist": [
+        170
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "47bt.com": {
+      "ms": 1214,
+      "hist": [
+        1214
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1797833905
+    },
+    "www.wuduanyun.com": {
+      "ms": 164,
+      "hist": [
+        164
+      ],
+      "colo": "NRT",
+      "probes": 2,
+      "ts": 1797833905
     }
   },
-  "probe_qualified": 985,
+  "probe_qualified": 797,
   "mode": "probe",
   "colo": {
     "香港": 30,
-    "KHH": 1,
     "新加坡": 30,
-    "日本东京": 8,
-    "美国西雅图": 18,
-    "韩国首尔": 1,
+    "美国洛杉矶": 14,
+    "日本东京": 6,
+    "美国西雅图": 8,
+    "韩国首尔": 2,
     "台湾台北": 2,
-    "印度孟买": 2,
-    "德国法兰克福": 1,
-    "美国洛杉矶": 3,
-    "美国圣何塞": 2
+    "印度孟买": 1,
+    "美国圣何塞": 5
   },
   "backup_published": 100,
   "ok": true,
   "published": 100,
   "top": [
-    "TG灵风-优选01·香港 43.161.228.229",
-    "TG灵风-优选02·香港 104.18.33.15",
+    "TG灵风-优选01·香港 104.18.33.15",
+    "TG灵风-优选02·香港 172.64.154.10",
     "TG灵风-优选03·香港 172.64.157.3",
     "TG灵风-优选04·香港 104.18.40.188",
-    "TG灵风-优选05·KHH 61.216.113.194"
+    "TG灵风-优选05·香港 104.18.33.178"
   ]
 }
