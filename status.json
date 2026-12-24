@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:08:42Z",
+  "updated_at": "2026-12-24T04:12:28Z",
   "sources": {
     "qilin_ip": 40,
     "linglu-03": 133,
@@ -19,7 +19,7 @@
     "junzhen-telecom": 27,
     "junzhen-unicom": 12,
     "svip-s": 37,
-    "bestcf-mia": 20,
+    "bestcf-mia": 18,
     "love-ztm": 14,
     "bestcf-vps789-top100": 102,
     "bestcf-cfyes": 17,
@@ -28,10 +28,23 @@
     "bestcf-qms": 9,
     "jiechao": 10,
     "bestcf-senflare-domain": 4,
-    "love-ztm-telecom": 3
+    "love-ztm-telecom": 3,
+    "bestcf-gslege": 12,
+    "bestcf-vvhan": 32,
+    "bestcf-nirevil": 37,
+    "bestcf-lzj": 52,
+    "yuanxiawan": 15,
+    "ahang": 10,
+    "einsitang": 20,
+    "hubbylei": 10,
+    "bestcf-zhixuanwang": 10,
+    "bestcf-ircf-ip": 15,
+    "bestcf-tiancheng2": 68,
+    "bestcf-cmliu": 34,
+    "svip-full": 394
   },
-  "unique": 1477,
-  "tls_passed": 1408,
+  "unique": 2028,
+  "tls_passed": 1820,
   "denied": 6,
   "auto_deny": {
     "www.stheadline.com": 1800259157,
@@ -55,8 +68,8 @@
       "last_changed": 1798081704
     },
     "vps789": {
-      "hash": "25df2e870eab797d1814b9966651cbce",
-      "last_changed": 1798081704
+      "hash": "be1df0e94315cf818b97df04c9946ee1",
+      "last_changed": 1798085524
     },
     "bestcf-domain": {
       "hash": "ba79648a8ee7b52449d7cb3662a35a39",
@@ -67,12 +80,12 @@
       "last_changed": 1798062969
     },
     "wetest": {
-      "hash": "b0403d8d3ee6f675dd32686831f064b8",
-      "last_changed": 1798075674
+      "hash": "58d2497c8a7b458a312a8927a5caf0a4",
+      "last_changed": 1798085524
     },
     "ymyuuu": {
-      "hash": "e9a1e7e3435e7515b535637903250068",
-      "last_changed": 1798081704
+      "hash": "8414473e2e196e63a21209356ca71a1b",
+      "last_changed": 1798085524
     },
     "lancelot": {
       "hash": "a66edb113450f95a0158f06d40cd1435",
@@ -95,8 +108,8 @@
       "last_changed": 1797658107
     },
     "bestcf-uouin": {
-      "hash": "69919b83e1801756113af0fa4548e96b",
-      "last_changed": 1798075674
+      "hash": "840567551d5ba8611f2cf32f29f27c99",
+      "last_changed": 1798085524
     },
     "bestcf-luoli": {
       "hash": "1e2bb8e09c10738203b63215936a3ac8",
@@ -119,20 +132,20 @@
       "last_changed": 1798053309
     },
     "bestcf-mia": {
-      "hash": "fe76f6486777067bf07cd5490ad095a3",
-      "last_changed": 1798075674
+      "hash": "06b13b09631ac7464ef3dda6dba60db9",
+      "last_changed": 1798085524
     },
     "love-ztm": {
       "hash": "be66cba2bf748cc00179315188a9885f",
       "last_changed": 1798081704
     },
     "bestcf-vps789-top100": {
-      "hash": "3e3f5e76a295a830a4017ad13ab9ca8f",
-      "last_changed": 1798075674
+      "hash": "9abcb96bf5de41816b1ef1ca8f903247",
+      "last_changed": 1798085524
     },
     "bestcf-cfyes": {
-      "hash": "6f7919374416ff8c6b2cdc343aa713a5",
-      "last_changed": 1798075674
+      "hash": "3afe0483cfc36f0bf1d93ffd20f2a5db",
+      "last_changed": 1798085524
     },
     "bestcf-domain-mini": {
       "hash": "6d89b04f7bb387fc55774616d5ae5664",
@@ -157,6 +170,58 @@
     "love-ztm-telecom": {
       "hash": "d04ddfd8e2f0c90ea3b95f643af6f798",
       "last_changed": 1797833886
+    },
+    "bestcf-gslege": {
+      "hash": "cd2d704ea0704c21e05dee23464cf963",
+      "last_changed": 1798085524
+    },
+    "bestcf-vvhan": {
+      "hash": "c3881f4cf6f935f2fe8bfd7c0e0f3fec",
+      "last_changed": 1798085524
+    },
+    "bestcf-nirevil": {
+      "hash": "442257499a03d05f060c95db92ece20f",
+      "last_changed": 1798085524
+    },
+    "bestcf-lzj": {
+      "hash": "d34d000259bd48b38ff9e211b4f6e637",
+      "last_changed": 1798085524
+    },
+    "yuanxiawan": {
+      "hash": "f11585b7a3274c7010701a49572be4a6",
+      "last_changed": 1798085524
+    },
+    "ahang": {
+      "hash": "1bd869b62fe5f6aefeeba7b1e6ae19b7",
+      "last_changed": 1798085524
+    },
+    "einsitang": {
+      "hash": "1ebeb697b4870adfb961e1d80ac206dc",
+      "last_changed": 1798085524
+    },
+    "hubbylei": {
+      "hash": "6c155594226f47135881dad86cb3825b",
+      "last_changed": 1798085524
+    },
+    "bestcf-zhixuanwang": {
+      "hash": "b947a8e0d9092d484f788888b3e27738",
+      "last_changed": 1798085524
+    },
+    "bestcf-ircf-ip": {
+      "hash": "54f02661d07f581988ab63c78ccb73f2",
+      "last_changed": 1798085524
+    },
+    "bestcf-tiancheng2": {
+      "hash": "ea5805368ca58a737bfed525c758df40",
+      "last_changed": 1798085524
+    },
+    "bestcf-cmliu": {
+      "hash": "a41f37d5c4535f97fb1af7b9decfc229",
+      "last_changed": 1798085524
+    },
+    "svip-full": {
+      "hash": "e34a7bce3e7b4e6e6dae7321528ddb1f",
+      "last_changed": 1798085524
     }
   },
   "active_spares": [
@@ -167,7 +232,20 @@
     "bestcf-qms",
     "jiechao",
     "bestcf-senflare-domain",
-    "love-ztm-telecom"
+    "love-ztm-telecom",
+    "bestcf-gslege",
+    "bestcf-vvhan",
+    "bestcf-nirevil",
+    "bestcf-lzj",
+    "yuanxiawan",
+    "ahang",
+    "einsitang",
+    "hubbylei",
+    "bestcf-zhixuanwang",
+    "bestcf-ircf-ip",
+    "bestcf-tiancheng2",
+    "bestcf-cmliu",
+    "svip-full"
   ],
   "stale_sources": [
     "bestcf-domain",
@@ -184,16 +262,72 @@
     "bestcf-senflare-domain",
     "love-ztm-telecom"
   ],
-  "replaced_sources": [],
-  "spare_pool_left": 0,
+  "replaced_sources": [
+    {
+      "dead": "bestcf-domain",
+      "spare": "bestcf-gslege"
+    },
+    {
+      "dead": "bestcf-domain-top",
+      "spare": "bestcf-vvhan"
+    },
+    {
+      "dead": "bestcf-domain-asia",
+      "spare": "bestcf-nirevil"
+    },
+    {
+      "dead": "bestcf-wuya",
+      "spare": "bestcf-lzj"
+    },
+    {
+      "dead": "bestcf-luoli",
+      "spare": "yuanxiawan"
+    },
+    {
+      "dead": "bestcf-ircf",
+      "spare": "ahang"
+    },
+    {
+      "dead": "junzhen-telecom",
+      "spare": "einsitang"
+    },
+    {
+      "dead": "junzhen-unicom",
+      "spare": "hubbylei"
+    },
+    {
+      "dead": "bestcf-domain-mini",
+      "spare": "bestcf-zhixuanwang"
+    },
+    {
+      "dead": "bestcf-ygkkk",
+      "spare": "bestcf-ircf-ip"
+    },
+    {
+      "dead": "bestcf-qms",
+      "spare": "bestcf-tiancheng2"
+    },
+    {
+      "dead": "bestcf-senflare-domain",
+      "spare": "bestcf-cmliu"
+    },
+    {
+      "dead": "love-ztm-telecom",
+      "spare": "svip-full"
+    }
+  ],
+  "spare_pool_left": 5,
   "fresh_retested": 15,
   "probe_fails": {
-    "4.240.110.47": 1
+    "4.240.110.47": 1,
+    "5.129.214.125": 1,
+    "52.193.226.127": 1,
+    "194.68.32.99": 1
   },
   "newly_auto_denied": [],
   "probe_tested": 110,
-  "probe_passed": 110,
-  "probe_state_size": 792,
+  "probe_passed": 107,
+  "probe_state_size": 827,
   "probe_state": {
     "www.vastnovel.com": {
       "ms": 60,
@@ -285,18 +419,6 @@
       "colo": "HKG",
       "probes": 2,
       "ts": 1798048752
-    },
-    "www.ntu.edu.sg": {
-      "ms": 169,
-      "hist": [
-        159,
-        164,
-        165,
-        169
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797955635
     },
     "cfvip.cf.3666888.xyz": {
       "ms": 106,
@@ -700,17 +822,17 @@
       "ts": 1798011195
     },
     "hfqek.cf.3666888.xyz": {
-      "ms": 147,
+      "ms": 68,
       "hist": [
-        61,
         106,
         60,
         134,
-        147
+        147,
+        68
       ],
-      "colo": "SIN",
+      "colo": "HKG",
       "probes": 2,
-      "ts": 1798048752
+      "ts": 1798085548
     },
     "youxuan.cf.3666888.xyz": {
       "ms": 55,
@@ -901,16 +1023,6 @@
       "probes": 2,
       "ts": 1797959294
     },
-    "104.18.151.172": {
-      "ms": 2209,
-      "hist": [
-        165,
-        2209
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797955635
-    },
     "172.64.52.127": {
       "ms": 71,
       "hist": [
@@ -987,16 +1099,6 @@
       "colo": "HKG",
       "probes": 2,
       "ts": 1798048752
-    },
-    "www.udacity.com": {
-      "ms": 228,
-      "hist": [
-        70,
-        228
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
     },
     "kickstarter.com": {
       "ms": 171,
@@ -1235,16 +1337,6 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "www.elegantthemes.com": {
-      "ms": 172,
-      "hist": [
-        165,
-        172
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797955635
-    },
     "clickhouse.com": {
       "ms": 187,
       "hist": [
@@ -1386,14 +1478,15 @@
       "ts": 1797973239
     },
     "www.wto.org": {
-      "ms": 165,
+      "ms": 201,
       "hist": [
         74,
-        165
+        165,
+        201
       ],
       "colo": "SIN",
       "probes": 2,
-      "ts": 1797973239
+      "ts": 1798085548
     },
     "1.cf.636949.xyz": {
       "ms": 61,
@@ -1432,16 +1525,6 @@
       "colo": "HKG",
       "probes": 2,
       "ts": 1798038640
-    },
-    "api.producthunt.com": {
-      "ms": 1176,
-      "hist": [
-        166,
-        1176
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797955635
     },
     "ddk.cfyx.20237737.xyz": {
       "ms": 99,
@@ -1523,16 +1606,17 @@
       "ts": 1798075694
     },
     "www.trump.com": {
-      "ms": 164,
+      "ms": 170,
       "hist": [
         153,
         157,
         168,
-        164
+        164,
+        170
       ],
       "colo": "SJC",
       "probes": 2,
-      "ts": 1798005863
+      "ts": 1798085548
     },
     "104.18.223.253": {
       "ms": 177,
@@ -1629,16 +1713,6 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "videodelivery.net": {
-      "ms": 164,
-      "hist": [
-        165,
-        164
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797955635
-    },
     "www.trumpinternationalrealty.com": {
       "ms": 1196,
       "hist": [
@@ -1675,11 +1749,12 @@
       "ms": 163,
       "hist": [
         76,
+        163,
         163
       ],
       "colo": "SIN",
       "probes": 2,
-      "ts": 1797980043
+      "ts": 1798085548
     },
     "test2.509666.xyz": {
       "ms": 51,
@@ -1755,42 +1830,6 @@
       "probes": 2,
       "ts": 1798016928
     },
-    "chinatelecom.youxuan.zmxf.cc.cd": {
-      "ms": 200,
-      "hist": [
-        200
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "china-unicom.cname.cloudflare.468123.xyz": {
-      "ms": 226,
-      "hist": [
-        226
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "prizepicks.com": {
-      "ms": 244,
-      "hist": [
-        244
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "cf.1o.ee": {
-      "ms": 224,
-      "hist": [
-        224
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
-    },
     "162.159.24.131": {
       "ms": 168,
       "hist": [
@@ -1800,96 +1839,6 @@
       "colo": "SIN",
       "probes": 2,
       "ts": 1798011195
-    },
-    "cd.cloudflare.19931110.xyz": {
-      "ms": 213,
-      "hist": [
-        213
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "www.mastervolt.com": {
-      "ms": 246,
-      "hist": [
-        246
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "www.visa.com.sg": {
-      "ms": 170,
-      "hist": [
-        170
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "www.visa.com.hk": {
-      "ms": 247,
-      "hist": [
-        247
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "www.elysee.fr": {
-      "ms": 166,
-      "hist": [
-        166
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "ikankeji.com": {
-      "ms": 178,
-      "hist": [
-        178
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "cf-site.1o.ee": {
-      "ms": 142,
-      "hist": [
-        142
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "www.apnic.net": {
-      "ms": 173,
-      "hist": [
-        173
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "cdns.doon.eu.org": {
-      "ms": 186,
-      "hist": [
-        186
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "abuse.cloudflare.com": {
-      "ms": 166,
-      "hist": [
-        166
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797955635
     },
     "china-telecom.cname.cloudflare.468123.xyz": {
       "ms": 149,
@@ -1902,24 +1851,6 @@
       "probes": 2,
       "ts": 1798081722
     },
-    "email.lg.com": {
-      "ms": 173,
-      "hist": [
-        173
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1797955635
-    },
-    "cmcc.cf.107211.xyz": {
-      "ms": 201,
-      "hist": [
-        201
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1797955635
-    },
     "www.hdmoli.com": {
       "ms": 107,
       "hist": [
@@ -1929,15 +1860,6 @@
       "colo": "HKG",
       "probes": 2,
       "ts": 1798081722
-    },
-    "cf-node.1o.ee": {
-      "ms": 225,
-      "hist": [
-        225
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1797955635
     },
     "baota.us.kg": {
       "ms": 174,
@@ -1982,14 +1904,15 @@
       "ts": 1798081722
     },
     "172.64.48.226": {
-      "ms": 163,
+      "ms": 171,
       "hist": [
         74,
-        163
+        163,
+        171
       ],
       "colo": "SIN",
       "probes": 2,
-      "ts": 1797989360
+      "ts": 1798085548
     },
     "ct.hw.090227.xyz": {
       "ms": 189,
@@ -2062,14 +1985,15 @@
       "ts": 1798075694
     },
     "coreweave.com": {
-      "ms": 165,
+      "ms": 170,
       "hist": [
         75,
-        165
+        165,
+        170
       ],
       "colo": "SIN",
       "probes": 2,
-      "ts": 1797999129
+      "ts": 1798085548
     },
     "www.giannidelprete.it": {
       "ms": 67,
@@ -2117,14 +2041,15 @@
       "ts": 1798062989
     },
     "imooo.de": {
-      "ms": 165,
+      "ms": 164,
       "hist": [
         67,
-        165
+        165,
+        164
       ],
       "colo": "SIN",
       "probes": 2,
-      "ts": 1797989360
+      "ts": 1798085548
     },
     "komga.aqua-aria.company": {
       "ms": 169,
@@ -2782,14 +2707,15 @@
       "ts": 1798041985
     },
     "101yaoye.com": {
-      "ms": 167,
+      "ms": 54,
       "hist": [
         64,
-        167
+        167,
+        54
       ],
-      "colo": "SIN",
+      "colo": "HKG",
       "probes": 2,
-      "ts": 1798011195
+      "ts": 1798085548
     },
     "unpkg.com": {
       "ms": 167,
@@ -2876,14 +2802,15 @@
       "ts": 1798053340
     },
     "stores.staples.com": {
-      "ms": 149,
+      "ms": 46,
       "hist": [
         82,
-        149
+        149,
+        46
       ],
-      "colo": "SIN",
+      "colo": "HKG",
       "probes": 2,
-      "ts": 1798048752
+      "ts": 1798085548
     },
     "cf.yj250.bond": {
       "ms": 65,
@@ -2948,15 +2875,16 @@
       "ts": 1798066599
     },
     "test.cloudflare.182682.xyz": {
-      "ms": 49,
+      "ms": 47,
       "hist": [
         52,
         50,
-        49
+        49,
+        47
       ],
       "colo": "HKG",
       "probes": 2,
-      "ts": 1798053340
+      "ts": 1798085548
     },
     "login.rockwellautomation.com": {
       "ms": 67,
@@ -3124,13 +3052,14 @@
       "ts": 1798038640
     },
     "idc.urkeji.com": {
-      "ms": 142,
+      "ms": 153,
       "hist": [
-        142
+        142,
+        153
       ],
       "colo": "SIN",
       "probes": 2,
-      "ts": 1797999129
+      "ts": 1798085548
     },
     "cdn.ctn32.us.kg": {
       "ms": 3146,
@@ -3458,14 +3387,15 @@
       "ts": 1798011195
     },
     "www.fastsoso.cn": {
-      "ms": 143,
+      "ms": 127,
       "hist": [
         78,
-        143
+        143,
+        127
       ],
-      "colo": "NRT",
+      "colo": "HKG",
       "probes": 2,
-      "ts": 1798048752
+      "ts": 1798085548
     },
     "newsroom.avalara.com": {
       "ms": 185,
@@ -3567,13 +3497,14 @@
       "ts": 1798016928
     },
     "zoominfo.com": {
-      "ms": 164,
+      "ms": 168,
       "hist": [
-        164
+        164,
+        168
       ],
-      "colo": "SJC",
+      "colo": "LAX",
       "probes": 2,
-      "ts": 1798016928
+      "ts": 1798085548
     },
     "cf.877771.xyz": {
       "ms": 245,
@@ -4747,13 +4678,14 @@
       "ts": 1798038640
     },
     "dl.macked.app": {
-      "ms": 164,
+      "ms": 194,
       "hist": [
-        164
+        164,
+        194
       ],
-      "colo": "AMS",
+      "colo": "LAX",
       "probes": 2,
-      "ts": 1798038640
+      "ts": 1798085548
     },
     "i.jpg.dog": {
       "ms": 205,
@@ -5108,15 +5040,6 @@
       "colo": "MFM",
       "probes": 2,
       "ts": 1798075694
-    },
-    "129.154.55.204": {
-      "ms": 74,
-      "hist": [
-        74
-      ],
-      "colo": "ICN",
-      "probes": 2,
-      "ts": 1798053340
     },
     "35.74.79.196": {
       "ms": 72,
@@ -6027,15 +5950,6 @@
       "probes": 2,
       "ts": 1798066599
     },
-    "104.18.34.226": {
-      "ms": 237,
-      "hist": [
-        237
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1798066599
-    },
     "172.64.229.60": {
       "ms": 54,
       "hist": [
@@ -6243,15 +6157,6 @@
       "probes": 2,
       "ts": 1798069987
     },
-    "107.182.188.185": {
-      "ms": 187,
-      "hist": [
-        187
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1798069987
-    },
     "104.17.156.173": {
       "ms": 172,
       "hist": [
@@ -6288,24 +6193,6 @@
       "probes": 2,
       "ts": 1798069987
     },
-    "172.64.151.114": {
-      "ms": 165,
-      "hist": [
-        165
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.16.81.179": {
-      "ms": 169,
-      "hist": [
-        169
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "64.188.83.202": {
       "ms": 266,
       "hist": [
@@ -6315,57 +6202,12 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "104.18.42.249": {
-      "ms": 2242,
-      "hist": [
-        2242
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.18.32.84": {
-      "ms": 165,
-      "hist": [
-        165
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.17.31.21": {
-      "ms": 216,
-      "hist": [
-        216
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "104.21.87.225": {
       "ms": 219,
       "hist": [
         219
       ],
       "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.17.132.73": {
-      "ms": 1017,
-      "hist": [
-        1017
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "125.229.205.26": {
-      "ms": 66,
-      "hist": [
-        66
-      ],
-      "colo": "SIN",
       "probes": 2,
       "ts": 1798075694
     },
@@ -6387,28 +6229,10 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "172.64.150.185": {
-      "ms": 170,
-      "hist": [
-        170
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "104.17.108.86": {
       "ms": 160,
       "hist": [
         160
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.16.159.215": {
-      "ms": 245,
-      "hist": [
-        245
       ],
       "colo": "HKG",
       "probes": 2,
@@ -6432,39 +6256,12 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "104.17.219.232": {
-      "ms": 170,
-      "hist": [
-        170
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.18.36.51": {
-      "ms": 165,
-      "hist": [
-        165
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "alternativeto.net": {
       "ms": 183,
       "hist": [
         183
       ],
       "colo": "SEA",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.16.252.6": {
-      "ms": 192,
-      "hist": [
-        192
-      ],
-      "colo": "HKG",
       "probes": 2,
       "ts": 1798075694
     },
@@ -6495,33 +6292,6 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "172.64.146.10": {
-      "ms": 239,
-      "hist": [
-        239
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.17.143.191": {
-      "ms": 233,
-      "hist": [
-        233
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "162.159.82.88": {
-      "ms": 254,
-      "hist": [
-        254
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "hostinger.com": {
       "ms": 1302,
       "hist": [
@@ -6537,42 +6307,6 @@
         169
       ],
       "colo": "SIN",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.18.233.18": {
-      "ms": 164,
-      "hist": [
-        164
-      ],
-      "colo": "LAX",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.17.223.210": {
-      "ms": 166,
-      "hist": [
-        166
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.19.152.152": {
-      "ms": 170,
-      "hist": [
-        170
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.17.118.104": {
-      "ms": 152,
-      "hist": [
-        152
-      ],
-      "colo": "HKG",
       "probes": 2,
       "ts": 1798075694
     },
@@ -6666,24 +6400,6 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "104.29.125.199": {
-      "ms": 210,
-      "hist": [
-        210
-      ],
-      "colo": "FRA",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.16.251.8": {
-      "ms": 250,
-      "hist": [
-        250
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "104.21.91.231": {
       "ms": 193,
       "hist": [
@@ -6702,15 +6418,6 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "104.17.145.92": {
-      "ms": 144,
-      "hist": [
-        144
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "47.80.13.32": {
       "ms": 96,
       "hist": [
@@ -6720,57 +6427,12 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "172.64.229.67": {
-      "ms": 97,
-      "hist": [
-        97
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "198.41.208.44": {
-      "ms": 167,
-      "hist": [
-        167
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.18.44.83": {
-      "ms": 74,
-      "hist": [
-        74
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "61.15.60.54": {
       "ms": 316,
       "hist": [
         316
       ],
       "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.17.152.79": {
-      "ms": 152,
-      "hist": [
-        152
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.17.137.184": {
-      "ms": 171,
-      "hist": [
-        171
-      ],
-      "colo": "SJC",
       "probes": 2,
       "ts": 1798075694
     },
@@ -6828,15 +6490,6 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "104.17.159.20": {
-      "ms": 157,
-      "hist": [
-        157
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "uptimerobot.com": {
       "ms": 205,
       "hist": [
@@ -6855,15 +6508,6 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "104.16.84.193": {
-      "ms": 183,
-      "hist": [
-        183
-      ],
-      "colo": "SJC",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "i.loli.net": {
       "ms": 216,
       "hist": [
@@ -6873,39 +6517,12 @@
       "probes": 2,
       "ts": 1798075694
     },
-    "104.16.150.231": {
-      "ms": 145,
-      "hist": [
-        145
-      ],
-      "colo": "HKG",
-      "probes": 2,
-      "ts": 1798075694
-    },
     "sanctuarywealth.com": {
       "ms": 220,
       "hist": [
         220
       ],
       "colo": "SEA",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "172.64.157.41": {
-      "ms": 142,
-      "hist": [
-        142
-      ],
-      "colo": "SIN",
-      "probes": 2,
-      "ts": 1798075694
-    },
-    "104.18.45.242": {
-      "ms": 63,
-      "hist": [
-        63
-      ],
-      "colo": "HKG",
       "probes": 2,
       "ts": 1798075694
     },
@@ -7844,21 +7461,857 @@
       "colo": "SEA",
       "probes": 2,
       "ts": 1798081722
+    },
+    "cf-site.1o.ee": {
+      "ms": 181,
+      "hist": [
+        181
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "188.114.96.219": {
+      "ms": 226,
+      "hist": [
+        226
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.131.22": {
+      "ms": 170,
+      "hist": [
+        170
+      ],
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "188.255.156.209": {
+      "ms": 162,
+      "hist": [
+        162
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "94.143.138.159": {
+      "ms": 272,
+      "hist": [
+        272
+      ],
+      "colo": "MAD",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.176.207": {
+      "ms": 1103,
+      "hist": [
+        1103
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.180.116": {
+      "ms": 184,
+      "hist": [
+        184
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.149.59": {
+      "ms": 2234,
+      "hist": [
+        2234
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.16.140.121": {
+      "ms": 165,
+      "hist": [
+        165
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "158.247.210.172": {
+      "ms": 308,
+      "hist": [
+        308
+      ],
+      "colo": "ICN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "111.88.74.167": {
+      "ms": 199,
+      "hist": [
+        199
+      ],
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "194.180.191.200": {
+      "ms": 296,
+      "hist": [
+        296
+      ],
+      "colo": "KIV",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.18.33.193": {
+      "ms": 115,
+      "hist": [
+        115
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.59.154": {
+      "ms": 173,
+      "hist": [
+        173
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.163.200": {
+      "ms": 161,
+      "hist": [
+        161
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.23.237": {
+      "ms": 172,
+      "hist": [
+        172
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.20.52.125": {
+      "ms": 207,
+      "hist": [
+        207
+      ],
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.67.64.5": {
+      "ms": 203,
+      "hist": [
+        203
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.18.47.187": {
+      "ms": 57,
+      "hist": [
+        57
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "chinatelecom.youxuan.zmxf.cc.cd": {
+      "ms": 165,
+      "hist": [
+        165
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "192.6.161.16": {
+      "ms": 226,
+      "hist": [
+        226
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "3.0.50.69": {
+      "ms": 208,
+      "hist": [
+        208
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "65.20.105.75": {
+      "ms": 256,
+      "hist": [
+        256
+      ],
+      "colo": "MAD",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.50.128": {
+      "ms": 1231,
+      "hist": [
+        1231
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.16.74.138": {
+      "ms": 168,
+      "hist": [
+        168
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.64.146.128": {
+      "ms": 278,
+      "hist": [
+        278
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.64.145.202": {
+      "ms": 60,
+      "hist": [
+        60
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "64.188.125.121": {
+      "ms": 279,
+      "hist": [
+        279
+      ],
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "45.90.218.109": {
+      "ms": 254,
+      "hist": [
+        254
+      ],
+      "colo": "ARN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.19.55.84": {
+      "ms": 175,
+      "hist": [
+        175
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "45.90.218.11": {
+      "ms": 260,
+      "hist": [
+        260
+      ],
+      "colo": "HEL",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.67.138.136": {
+      "ms": 201,
+      "hist": [
+        201
+      ],
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "130.94.58.215": {
+      "ms": 351,
+      "hist": [
+        351
+      ],
+      "colo": "PMO",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "188.114.99.106": {
+      "ms": 165,
+      "hist": [
+        165
+      ],
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "62.233.57.13": {
+      "ms": 221,
+      "hist": [
+        221
+      ],
+      "colo": "PRG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "68.233.107.29": {
+      "ms": 633,
+      "hist": [
+        633
+      ],
+      "colo": "BOM",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.18.73.131": {
+      "ms": 165,
+      "hist": [
+        165
+      ],
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.64.144.47": {
+      "ms": 97,
+      "hist": [
+        97
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.25.247.169": {
+      "ms": 204,
+      "hist": [
+        204
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "51.161.131.192": {
+      "ms": 296,
+      "hist": [
+        296
+      ],
+      "colo": "SYD",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "40.233.71.238": {
+      "ms": 260,
+      "hist": [
+        260
+      ],
+      "colo": "YYZ",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.19.144.149": {
+      "ms": 164,
+      "hist": [
+        164
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "198.41.209.165": {
+      "ms": 249,
+      "hist": [
+        249
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "china-unicom.cname.cloudflare.468123.xyz": {
+      "ms": 51,
+      "hist": [
+        51
+      ],
+      "colo": "SIN",
+      "probes": 1,
+      "ts": 1798085548
+    },
+    "104.17.160.5": {
+      "ms": 154,
+      "hist": [
+        154
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.64.156.206": {
+      "ms": 82,
+      "hist": [
+        82
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.67.203.83": {
+      "ms": 238,
+      "hist": [
+        238
+      ],
+      "colo": "AMS",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.105.140": {
+      "ms": 169,
+      "hist": [
+        169
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.76.90": {
+      "ms": 180,
+      "hist": [
+        180
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "212.2.227.187": {
+      "ms": 451,
+      "hist": [
+        451
+      ],
+      "colo": "WAW",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "prizepicks.com": {
+      "ms": 148,
+      "hist": [
+        148
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "138.2.87.237": {
+      "ms": 226,
+      "hist": [
+        226
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.20.6.83": {
+      "ms": 216,
+      "hist": [
+        216
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "212.116.234.223": {
+      "ms": 1336,
+      "hist": [
+        1336
+      ],
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "cf.1o.ee": {
+      "ms": 148,
+      "hist": [
+        148
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.148.93": {
+      "ms": 171,
+      "hist": [
+        171
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.64.155.46": {
+      "ms": 103,
+      "hist": [
+        103
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "193.180.211.155": {
+      "ms": 271,
+      "hist": [
+        271
+      ],
+      "colo": "CPH",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.64.150.159": {
+      "ms": 165,
+      "hist": [
+        165
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "141.11.86.163": {
+      "ms": 308,
+      "hist": [
+        308
+      ],
+      "colo": "TPE",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "62.83.11.212": {
+      "ms": 226,
+      "hist": [
+        226
+      ],
+      "colo": "VIE",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "85.90.197.158": {
+      "ms": 297,
+      "hist": [
+        297
+      ],
+      "colo": "ATH",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "93.93.119.91": {
+      "ms": 269,
+      "hist": [
+        269
+      ],
+      "colo": "MAD",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.18.38.156": {
+      "ms": 165,
+      "hist": [
+        165
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.64.79.11": {
+      "ms": 167,
+      "hist": [
+        167
+      ],
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "155.103.71.111": {
+      "ms": 246,
+      "hist": [
+        246
+      ],
+      "colo": "SOF",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "43.160.254.163": {
+      "ms": 81,
+      "hist": [
+        81
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.18.68.114": {
+      "ms": 1206,
+      "hist": [
+        1206
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "cd.cloudflare.19931110.xyz": {
+      "ms": 69,
+      "hist": [
+        69
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "www.ntu.edu.sg": {
+      "ms": 167,
+      "hist": [
+        167
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.21.17.223": {
+      "ms": 196,
+      "hist": [
+        196
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "www.mastervolt.com": {
+      "ms": 148,
+      "hist": [
+        148
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "www.visa.com.sg": {
+      "ms": 161,
+      "hist": [
+        161
+      ],
+      "colo": "SEA",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "193.124.58.171": {
+      "ms": 262,
+      "hist": [
+        262
+      ],
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.158.236": {
+      "ms": 160,
+      "hist": [
+        160
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "67.209.183.236": {
+      "ms": 196,
+      "hist": [
+        196
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.18.39.195": {
+      "ms": 63,
+      "hist": [
+        63
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "167.233.25.42": {
+      "ms": 227,
+      "hist": [
+        227
+      ],
+      "colo": "FRA",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "162.159.237.86": {
+      "ms": 168,
+      "hist": [
+        168
+      ],
+      "colo": "SJC",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "185.155.235.58": {
+      "ms": 316,
+      "hist": [
+        316
+      ],
+      "colo": "HKG",
+      "probes": 1,
+      "ts": 1798085548
+    },
+    "172.64.159.120": {
+      "ms": 69,
+      "hist": [
+        69
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "172.66.214.49": {
+      "ms": 237,
+      "hist": [
+        237
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "159.195.249.188": {
+      "ms": 1204,
+      "hist": [
+        1204
+      ],
+      "colo": "VIE",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "78.17.180.84": {
+      "ms": 218,
+      "hist": [
+        218
+      ],
+      "colo": "MAD",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.17.151.81": {
+      "ms": 152,
+      "hist": [
+        152
+      ],
+      "colo": "HKG",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "213.7.187.34": {
+      "ms": 317,
+      "hist": [
+        317
+      ],
+      "colo": "LCA",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "80.211.79.108": {
+      "ms": 238,
+      "hist": [
+        238
+      ],
+      "colo": "MXP",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "188.255.157.153": {
+      "ms": 179,
+      "hist": [
+        179
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.19.88.25": {
+      "ms": 1206,
+      "hist": [
+        1206
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "www.visa.com.hk": {
+      "ms": 251,
+      "hist": [
+        251
+      ],
+      "colo": "LAX",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "104.18.46.85": {
+      "ms": 74,
+      "hist": [
+        74
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "160.187.1.101": {
+      "ms": 235,
+      "hist": [
+        235
+      ],
+      "colo": null,
+      "probes": 2,
+      "ts": 1798085548
+    },
+    "147.139.189.225": {
+      "ms": 352,
+      "hist": [
+        352
+      ],
+      "colo": "SIN",
+      "probes": 2,
+      "ts": 1798085548
     }
   },
-  "probe_qualified": 738,
+  "probe_qualified": 769,
   "mode": "probe",
   "colo": {
     "香港": 30,
-    "MFM": 1,
     "新加坡": 30,
+    "MFM": 1,
     "日本东京": 12,
-    "韩国首尔": 3,
-    "美国洛杉矶": 12,
-    "美国西雅图": 7,
+    "韩国首尔": 2,
+    "美国洛杉矶": 13,
+    "美国西雅图": 9,
     "台湾台北": 1,
-    "美国圣何塞": 3,
-    "荷兰阿姆斯特丹": 1
+    "美国圣何塞": 2
   },
   "backup_published": 100,
   "ok": true,
