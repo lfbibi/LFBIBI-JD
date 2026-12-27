@@ -46,3 +46,13 @@ kafemars-hk https://raw.githubusercontent.com/KafeMars/best-ips-domains/refs/hea
 burylove-asia https://raw.githubusercontent.com/burylove-baby/cf-ips/refs/heads/main/asia.txt
 meishero-hk https://raw.githubusercontent.com/meishero/filtercfipforcmliu/refs/heads/main/ip_filter_result_443_HK.txt
 senflare-iplist https://raw.githubusercontent.com/onlyno999/Senflare-Senflare-IP/refs/heads/main/IPlist.txt
+meishero-jp https://raw.githubusercontent.com/meishero/filtercfipforcmliu/refs/heads/main/ip_filter_result_443_JP.txt
+meishero-sg https://raw.githubusercontent.com/meishero/filtercfipforcmliu/refs/heads/main/ip_filter_result_443_SG.txt
+kafemars-jp https://raw.githubusercontent.com/KafeMars/best-ips-domains/refs/heads/main/CF-BestIPs-JP
+kafemars-sg https://raw.githubusercontent.com/KafeMars/best-ips-domains/refs/heads/main/CF-BestIPs-SG
+kafemars-a https://raw.githubusercontent.com/KafeMars/best-ips-domains/refs/heads/main/CF-BestIPs-A
+burylove-ai https://raw.githubusercontent.com/burylove-baby/cf-ips/refs/heads/main/ai.txt
+love-ztm-ufull https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/ufull_ips.txt
+pangouai-nodes https://raw.githubusercontent.com/pangouai/cfip/refs/heads/main/public/nodes.txt
+siusiusiu-ip https://raw.githubusercontent.com/siusiusiu-lang/cfip/refs/heads/main/ip.txt
+wesleylin599-ip https://raw.githubusercontent.com/wesleylin599/cfip/refs/heads/main/ip.txt
