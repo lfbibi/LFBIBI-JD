@@ -140,6 +140,8 @@ def collect_sources(prev_status, now):
     并从备用源池激活一个新源顶上（激活记录存 status.json）。"""
     state = dict(prev_status.get("sources_state") or {})
     active_spares = list(prev_status.get("active_spares") or [])
+    replaced_dead = list(prev_status.get("replaced_dead") or [])
+    legacy_status = "replaced_dead" not in prev_status and bool(active_spares)
     spares = load_candidates()
     spare_map = dict(spares)
     all_sources = SOURCES + [(n, spare_map[n]) for n in active_spares if n in spare_map]
@@ -165,16 +167,24 @@ def collect_sources(prev_status, now):
 
     stale = [n for n, _ in all_sources
              if now - (state.get(n) or {}).get("last_changed", now) > SOURCE_STALE_SEC]
+    # 已顶替过的停更源不再重复激活备用源；源恢复更新后移出名单，
+    # 日后再次停更可再顶替一次。
+    if legacy_status:
+        # 旧版 status.json 没记已顶替名单，但已有激活的备用源：
+        # 现有停更源视为已顶替，避免升级后把备用池再吃一遍。
+        replaced_dead = list(stale)
+    replaced_dead = [n for n in replaced_dead if n in stale]
     replaced = []
     if stale:
         print(f"stale sources (>48h unchanged): {stale}")
-        for dead in stale:
+        for dead in [n for n in stale if n not in replaced_dead]:
             nxt = next((n for n, _ in spares
                         if n not in active_spares and n not in stale), None)
             if not nxt:
                 print("spare pool empty, no replacement")
                 break
             active_spares.append(nxt)
+            replaced_dead.append(dead)
             replaced.append({"dead": dead, "spare": nxt})
             try:
                 text = fetch(spare_map[nxt])
@@ -196,6 +206,7 @@ def collect_sources(prev_status, now):
             if host not in out:
                 out[host] = {"source": name, "is_ip": bool(IP_RE.match(host))}
     info = {"sources_state": state, "active_spares": active_spares,
+            "replaced_dead": replaced_dead,
             "stale_sources": stale, "replaced_sources": replaced,
             "spare_pool_left": len([n for n, _ in spares if n not in active_spares])}
     return out, counts, info
