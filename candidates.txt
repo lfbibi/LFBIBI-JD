@@ -56,3 +56,9 @@ love-ztm-ufull https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/u
 pangouai-nodes https://raw.githubusercontent.com/pangouai/cfip/refs/heads/main/public/nodes.txt
 siusiusiu-ip https://raw.githubusercontent.com/siusiusiu-lang/cfip/refs/heads/main/ip.txt
 wesleylin599-ip https://raw.githubusercontent.com/wesleylin599/cfip/refs/heads/main/ip.txt
+jkbot-v4-70 https://raw.githubusercontent.com/jkbot-dd/cfip/refs/heads/main/cf_ips_v4_70.txt
+longyudev-ip https://raw.githubusercontent.com/longyudev/cfnb-ip/refs/heads/main/ip.txt
+susu972866749-ip https://raw.githubusercontent.com/susu972866749/cf-ip/refs/heads/main/ip.txt
+lolo810-cm https://raw.githubusercontent.com/lolo810/cfdata-results/refs/heads/main/cm.txt
+zcf794743-ip https://raw.githubusercontent.com/zcf794743/cfip_collect/refs/heads/main/ip.txt
+meishero-us https://raw.githubusercontent.com/meishero/filtercfipforcmliu/refs/heads/main/ip_filter_result_443_US.txt
